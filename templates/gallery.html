@@ -1,0 +1,128 @@
+<script>
+for (const gallery of document.querySelectorAll('.gallery')) {
+  const track = gallery.querySelector('.track');
+  const controls = gallery.querySelector('.controls');
+  const dots = new Map();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries)
+      dots.get(entry.target).classList.toggle('visible', entry.intersectionRatio >= 0.5);
+  }, {root:track, threshold:[0, 0.5]});
+  for (const item of track.children) {
+    const dot = document.createElement('span');
+    dot.className = 'dot';
+    controls.append(dot);
+    dots.set(item, dot);
+    observer.observe(item);
+  }
+}
+
+const yearTabs = Array.from(document.querySelectorAll('.article-browser [role="tab"]'));
+function selectYear(selected) {
+  for (const tab of yearTabs) {
+    const active = tab === selected;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+  }
+}
+yearTabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => selectYear(tab));
+  tab.addEventListener('keydown', event => {
+    const count = yearTabs.length;
+    const targets = {ArrowLeft:(index + count - 1) % count, ArrowRight:(index + 1) % count, Home:0, End:count - 1};
+    if (!Object.hasOwn(targets, event.key)) return;
+    event.preventDefault();
+    const next = yearTabs[targets[event.key]];
+    selectYear(next);
+    next.focus();
+  });
+});
+
+const shortcuts = Array.from(document.querySelectorAll('.section-nav a:not([href="#about"])'));
+const sections = shortcuts.map(link => document.getElementById(link.hash.slice(1)));
+const header = document.querySelector('header');
+const aboutLink = document.querySelector('.section-nav a[href="#about"]');
+const aboutView = document.getElementById('about');
+const portfolio = document.getElementById('portfolio');
+let currentShortcut;
+
+let destination;
+function markShortcut(link) {
+  if (currentShortcut === link) return;
+  currentShortcut?.removeAttribute('aria-current');
+  currentShortcut = link;
+  link.setAttribute('aria-current', 'location');
+}
+
+function syncShortcut() {
+  if (portfolio.hidden) return;
+  const boundary = header.getBoundingClientRect().bottom + 1;
+  let index = 0;
+  for (let i = 1; i < sections.length; i++) {
+    if (sections[i].getBoundingClientRect().top > boundary) break;
+    index = i;
+  }
+  const page = document.scrollingElement;
+  if (page.scrollTop > 0 && page.scrollHeight - page.clientHeight - page.scrollTop <= 1)
+    index = shortcuts.length - 1;
+  if (destination && Math.abs(document.querySelector(destination.hash).getBoundingClientRect().top - (boundary - 1)) > 1) return;
+  destination = null;
+  markShortcut(shortcuts[index]);
+}
+
+function displayView() {
+  const about = location.hash === '#about';
+  const changed = portfolio.hidden !== about;
+  portfolio.hidden = about;
+  aboutView.hidden = !about;
+  document.title = about ? '소개 — Doublsb' : 'Doublsb — Portfolio';
+  if (about) markShortcut(aboutLink);
+  if (!changed) return;
+  destination = null;
+  const section = sections.find(element => '#' + element.id === location.hash);
+  if (!about && history.state?.portfolioY != null)
+    window.scrollTo({top:history.state.portfolioY, behavior:'instant'});
+  else if (!about && section)
+    section.scrollIntoView({behavior:'instant'});
+  else
+    window.scrollTo({top:0, behavior:'instant'});
+  syncShortcut();
+}
+
+for (const link of [...shortcuts, aboutLink]) {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (link === aboutLink || portfolio.hidden) {
+      event.preventDefault();
+      if (location.hash === link.hash) return;
+      if (!portfolio.hidden)
+        history.replaceState({...history.state, portfolioY:scrollY}, '');
+      history.pushState(null, '', link.hash);
+      displayView();
+      return;
+    }
+    destination = link;
+    markShortcut(link);
+  });
+}
+window.addEventListener('popstate', displayView);
+displayView();
+function resumeScrollTracking() {
+  destination = null;
+  syncShortcut();
+}
+for (const event of ['wheel', 'touchstart'])
+  window.addEventListener(event, resumeScrollTracking, {passive:true});
+window.addEventListener('hashchange', () => {
+  displayView();
+  if (destination && location.hash !== destination.hash) resumeScrollTracking();
+});
+window.addEventListener('keydown', event => {
+  if (['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(event.key)) resumeScrollTracking();
+});
+window.addEventListener('scroll', syncShortcut, {passive:true});
+window.addEventListener('pageshow', syncShortcut);
+const layoutObserver = new ResizeObserver(syncShortcut);
+for (const element of [header, ...sections]) layoutObserver.observe(element);
+syncShortcut();
+</script>
