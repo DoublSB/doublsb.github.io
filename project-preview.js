@@ -64,7 +64,7 @@ for (const card of document.querySelectorAll('.project-work')) {
   function start() {
     if (active) return;
     active = true;
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches || (!card.dataset.gif && !card.dataset.video)) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
       card.classList.add('show-description');
       return;
     }
@@ -77,6 +77,10 @@ for (const card of document.querySelectorAll('.project-work')) {
       positionPreview();
       window.addEventListener('scroll', positionPreview, true);
       window.addEventListener('resize', positionPreview);
+    }
+    if (!card.dataset.gif && !card.dataset.video) {
+      if (surface === cover) card.classList.add('show-description');
+      return;
     }
     function reveal(media) {
       if (!active || !media.isConnected) return;

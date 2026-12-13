@@ -247,7 +247,7 @@ figure{--delay:0ms}
  .company-row .works{margin-left:0}
  .works .featured-work{grid-column:span 2;grid-row:auto}
  .company-row .works,.personal-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
- .company-row .project-cover h3{padding:18px 6px 5px;font-size:14px}
+ .project-work .project-cover h3{padding:18px 6px 5px;font-size:14px}
  .company-row .project-period{white-space:normal}
 }
 
@@ -293,9 +293,9 @@ html:has(#portfolio:not([hidden])){scroll-snap-type:y proximity}
 @media(max-width:650px){
   #articles,#personal{display:flex;flex-direction:column}
   .company-row .project-period{font-size:clamp(10px,2.8vw,12px);white-space:nowrap}
-  .company-row .project-cover{aspect-ratio:auto}
-  .company-row .project-cover img{aspect-ratio:1.85}
-  .company-row .project-cover h3{position:static;grid-area:2/1;padding:5px 0;background:var(--paper);color:var(--ink)}
+  .project-work .project-cover{aspect-ratio:auto}
+  .project-work .project-cover img{aspect-ratio:1.85}
+  .project-work .project-cover h3{position:static;grid-area:2/1;padding:5px 0;background:var(--paper);color:var(--ink)}
 }
 
 .personal-grid{min-width:0;align-content:start;padding-left:var(--column-gap)}
