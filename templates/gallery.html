@@ -49,12 +49,17 @@ function syncShortcut() {
 }
 
 function displayView() {
-  const about = location.hash === '#about';
+  const target = document.getElementById(location.hash.slice(1));
+  const about = aboutView.contains(target);
   const changed = portfolio.hidden !== about;
   portfolio.hidden = about;
   aboutView.hidden = !about;
   document.title = about ? '소개 — Doublsb' : 'Doublsb — Portfolio';
   if (about) markShortcut(aboutLink);
+  if (about && target !== aboutView) {
+    if (changed) target.scrollIntoView({behavior:'instant'});
+    return;
+  }
   if (!changed) return;
   destination = null;
   const section = sections.find(element => '#' + element.id === location.hash);
@@ -72,6 +77,7 @@ for (const link of [...shortcuts, aboutLink]) {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     if (link === aboutLink || portfolio.hidden) {
       event.preventDefault();
+      if (link === aboutLink && portfolio.hidden) window.scrollTo({top:0, behavior:'instant'});
       if (location.hash === link.hash) return;
       if (!portfolio.hidden)
         history.replaceState({...history.state, portfolioY:scrollY}, '');

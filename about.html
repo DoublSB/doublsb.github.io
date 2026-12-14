@@ -7,7 +7,7 @@
 <link rel="preload" href="fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
 <script src="theme.js"></script>
-<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="portfolio.css?v=9389dd61ca">
 <script>
 if (document.fonts) {
   const root = document.documentElement;
@@ -23,35 +23,93 @@ if (document.fonts) {
 <header><a class="brand" href="index.html">Doublsb</a>
 <nav class="section-nav" aria-label="포트폴리오 섹션"><a href="index.html#projects">Project</a><a href="index.html#articles">Article</a><a href="index.html#personal">Personal</a><a href="index.html#about">Me</a></nav>
 <nav aria-label="바로가기"><button id="theme" aria-label="다크 모드" aria-pressed="false"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path class="moon" d="M20.5 14.4A8.7 8.7 0 0 1 9.6 3.5a8.8 8.8 0 1 0 10.9 10.9Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></nav></header>
-<main class="profile"><h2>팀에 좋은 방향을 생각해요</h2>
-<ol>
-<li>반복되는 문제는 프로세스를 개선하는 근본적인 해결 과정을 선택합니다.</li>
-<li>타 직군이 업무를 더 잘 할 수 있는 환경을 제공합니다.</li>
-<li>팀원들이 성장하는 것을 좋아하며, 틀을 깨는 경험을 제공하려고 노력합니다.</li>
-</ol>
-<h2>커뮤니케이션을 잘 해요</h2>
-<ol>
-<li>제너럴리스트라 타 직군의 작업방식을 고려하며 개발 과정을 조율할 수 있습니다.</li>
-<li>거절보다는 여러가지 대안을 제시합니다.</li>
-<li>동료/직무 피드백에서 커뮤니케이션 능력을 항상 큰 장점으로 말씀해주십니다.</li>
-</ol>
-<h2>지식을 공유하고 성장하는 걸 좋아해요</h2>
-<ol>
-<li>블로그에 다른 사람도 쉽게 이해할 수 있게 정보를 공유하려고 노력합니다.</li>
-<li>코드 리뷰를 환영하며, 잘 읽히는 클린 코드를 지향하고 개발 문서 작성에 신경씁니다.</li>
-<li>구조나 성능에 대한 고민을 동료 개발자들과 이야기하며 성장하는 것을 좋아합니다.</li>
-</ol>
-<h2>효율화 / 자동화가 너무 좋아요</h2>
-<ol>
-<li>CI/CD, 테스트 툴, AX 환경을 만드는 등 업무 과정을 효율적으로 만드는 것을 좋아합니다.</li>
-<li>개발 시간 확보와 효율성을 위해 컴퓨터에게 자동화로 넘겨줄 수 있는 일을 항상 고민합니다.</li>
-<li>프로파일링과 최적화를 좋아합니다. 성능이 개선될 때마다 짜릿함을 느낍니다.</li>
-</ol>
-<h2>게임 개발이 일이자 취미에요</h2>
-<ol>
-<li>중학생 때부터 게임 개발이 취미였고, 지금도 종종 무료로 개인 작품을 만들어 배포하는 등 게임에 진심입니다.</li>
-<li>과거의 나보다 더 높은 퀄리티와 재미를 가진 게임을 만드는 것을 목표로 삼고 있습니다.</li>
-</ol></main>
+<main class="profile"><div id="me">
+<div class="who">
+<h1>신서현</h1>
+<div class="job">Unity 개발 리드 · PM</div>
+<div class="company">반지하게임즈</div>
+<h2>개발 스택</h2>
+<dl class="stack">
+<div><dt>게임 엔진</dt><dd>Unity</dd></div>
+<div><dt>프로그래밍</dt><dd>C# · Lua</dd></div>
+<div><dt>그래픽스</dt><dd>URP · HLSL</dd></div>
+<div><dt>버전 관리</dt><dd>Git</dd></div>
+<div><dt>빌드 자동화</dt><dd>Jenkins · CI/CD</dd></div>
+<div><dt>기타</dt><dd>Blender · Photoshop</dd></div>
+</dl>
+</div>
+<div class="reading">
+<div aria-label="목차" id="me-index" role="navigation">
+<a href="#recent">최근 프로젝트</a>
+<a href="#leadership">개발 리드로서</a>
+<a href="#work">기억에 남는 작업</a>
+<a href="#strengths">자신 있는 분야</a>
+<a href="#generalist">제너럴리스트</a>
+</div>
+<div class="chapter">
+<h2 id="recent">최근 프로젝트 <a href="#me-index" aria-label="목차로 돌아가기">↑</a></h2>
+<div>
+<ul>
+<li><b>김씨 아저씨의 분노</b><span class="detail">개발 리드, PM, 아웃게임, <a href="item/index.html?id=projects/farmstone-kim">월드맵 렌더링</a>, TA 담당</span></li>
+<li><b>보존계</b><span class="detail">TA 담당. 디더링과 하프톤 효과를 위한 <a href="item/index.html?id=projects/cold-case">후처리 셰이더 개발</a></span></li>
+<li><b>Please One More Block</b><span class="detail">실험게임 페스티벌 Out of Index 2025에 전시한 개인 작업. 기획, <a href="item/index.html?id=projects/please-one-more-block">블록 맵 시스템</a>, 서버 개발 담당</span></li>
+</ul>
+</div>
+</div>
+<div class="chapter">
+<h2 id="leadership">개발 리드로서 <a href="#me-index" aria-label="목차로 돌아가기">↑</a></h2>
+<div>
+<ul>
+<li><b>사내 AX 프로젝트</b>
+  <ul class="ax-projects">
+    <li><a id="qa" href="item/index.html?id=articles/jenkins-qa">빌드할 때 QA 일감도 자동화하기</a></li>
+    <li><a id="cs-pr" href="item/index.html?id=articles/cs-pr">AI가 올린 PR을 어디까지 믿을 수 있을까?</a></li>
+  </ul>
+</li>
+<li><b>빌드 운영</b><span class="detail">팀과 함께 빌드별 QA 기간과 코드 변경 권한에 관한 운영 규칙 수립</span></li>
+<li><b>일정 조율</b><span class="detail">디렉터와 개발 범위를 정하고 기획·아트·개발팀 간 작업 순서와 일정 조율</span></li>
+<li><b>팀원 성장</b><span class="detail">팀원별로 키우고 싶은 역량을 고려해 업무 배분</span></li>
+<li><b>아키텍처 설계</b><span class="detail">완전 모듈화 아키텍처로 전환, <a href="item/index.html?id=articles/devlog-185">공용 라이브러리 구축</a></span></li>
+</ul>
+</div>
+</div>
+<div class="chapter">
+<h2 id="work">기억에 남는 작업 <a href="#me-index" aria-label="목차로 돌아가기">↑</a></h2>
+<div>
+<ul>
+<li><b>김씨 아저씨의 분노</b><span class="detail">카드 전용 카메라 2대와 RenderTexture를 제거하고 <a href="item/index.html?id=projects/farmstone-kim">UI 셰이더</a>로 조명과 카드 옆면 구현. 카드 화면 비교 시 <strong>평균 드로우콜 33.9% 감소</strong>, <strong>평균 FPS 8.2% 향상</strong></span></li>
+<li><b>김씨 아저씨의 분노 · 아트팀과의 PR 협업</b><span class="detail">아트팀이 PR로 제안한 <a href="item/index.html?id=articles/ai-shader-collaboration">바다 셰이더</a>의 표현을 유지하면서 코드를 재작성하고 최적화</span></li>
+<li><b>페이크북</b><span class="detail"><strong>약 35만 단어</strong> 현지화 과정에서 <a href="item/index.html?id=projects/fakebook">기존 세이브의 한국어 문장을 ID로 변환</a>. 세이브 호환 관련 <strong>고객 문의 0건</strong></span></li>
+<li><b>Zoey’s Journey</b><span class="detail">블록이 터지는 중에도 다른 블록을 움직일 수 있는 <a href="item/index.html?id=projects/zoeys-journey">실시간 멀티 스왑</a> 구조 설계</span></li>
+</ul>
+</div>
+</div>
+<div class="chapter">
+<h2 id="strengths">자신 있는 분야 <a href="#me-index" aria-label="목차로 돌아가기">↑</a></h2>
+<div>
+<ul>
+<li><b>최적화</b><span class="detail">월드맵 타일 <strong>약 3,000개</strong>에 GPU 인스턴싱과 LOD 적용. 맵 전체 표시 시 <strong>평균 드로우콜 200회</strong></span></li>
+<li><b>자동화</b><span class="detail">기존 PR을 분석해 요청 유형과 변경 위험도를 구분하는 하네스 설계. 고객 문의 분류부터 수정 PR 생성까지 자동화</span></li>
+<li><b>효율화</b><span class="detail">기획자가 카드 효과를 Lua로 작성하고 게임에서 바로 테스트할 수 있는 편집 환경 구축</span></li>
+<li><b>TA</b><span class="detail">월드맵의 구름 그림자·타일 호버 효과·점령 상태 표현 구현. UI Depth 셰이더 개발 및 전사 공용 라이브러리에 추가</span></li>
+</ul>
+</div>
+</div>
+<div class="chapter">
+<h2 id="generalist">제너럴리스트 <a href="#me-index" aria-label="목차로 돌아가기">↑</a></h2>
+<div>
+<ul>
+<li><b>기획부터 출시까지</b><span class="detail">게임 기획, 프로그래밍, 아트워크부터 스토어 출시 및 사후 관리까지 전 과정 경험</span></li>
+<li><b>게임 기획</b><span class="detail">〈How We Die〉 주사위 기반 덱빌딩 전투 시스템 설계<br/>〈Please One More Block〉 비동기 멀티플레이 퍼즐 기획</span></li>
+<li><b>시나리오 기획</b><span class="detail">〈How We Die〉 세계관, 캐릭터 설정 및 결말 구상<br/>〈Mell Chrismas〉 대화 선택지 조합에 따라 달라지는 5가지 엔딩 설계</span></li>
+<li><b>2D 아트</b><span class="detail">〈암살 말고 암선행〉 캐릭터 12명 일러스트 제작<br/><a href="https://doublsb.tistory.com/category/%EA%B8%B0%ED%83%80/%EA%B7%B8%EB%A6%BC" rel="noopener noreferrer" target="_blank">개인 그림 작업 모음 ↗</a></span></li>
+<li><b>게임 이펙트</b><span class="detail">〈엘리멘테일〉 불·물·번개 공격 이펙트 제작</span></li>
+<li><b>3D 아트</b><span class="detail">〈How We Die〉 보드판과 타일 모델링(Blender), 텍스처 제작(Photoshop)</span></li>
+</ul>
+</div>
+</div>
+</div>
+</div></main>
 <footer><nav aria-label="외부 링크"><a href="https://github.com/Doublsb" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-3c0-1-.3-2-1-2.5 3-.4 6-1.5 6-6a5 5 0 0 0-1.3-3.5c.1-1 .2-2-.4-3.2-1.5 0-3 .8-3.8 1.4a12 12 0 0 0-5 0C8.6 4.6 7 3.8 5.6 3.8c-.6 1.2-.5 2.2-.4 3.2A5 5 0 0 0 4 10.5c0 4.5 3 5.6 6 6-.8.6-1 1.5-1 2.5v3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/></svg></a><a href="https://doublsb.tistory.com/" aria-label="티스토리" title="티스토리"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2.7" fill="currentColor"/><circle cx="12" cy="5" r="2.7" fill="currentColor"/><circle cx="19" cy="5" r="2.7" fill="currentColor"/><circle cx="12" cy="12" r="2.7" fill="currentColor"/><circle cx="12" cy="19" r="2.7" fill="currentColor"/></svg></a></nav></footer>
 
 <!-- Cloudflare Web Analytics -->

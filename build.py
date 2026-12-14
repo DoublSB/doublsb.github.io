@@ -57,7 +57,8 @@ def write_page(path, title, main, root="", extras=""):
     home = "" if path == ROOT / "index.html" else root + "index.html"
     links = "".join(f'<a href="{home}#{group}">{heading}</a>' for group, (heading, _) in GROUPS.items())
     links += f'<a href="{home}#about">Me</a>'
-    path.write_text(LAYOUT.substitute(title=escape(title), main=main, root=root, extras=extras, section_links=links))
+    css_version = hashlib.sha256((ROOT / "portfolio.css").read_bytes()).hexdigest()[:10]
+    path.write_text(LAYOUT.substitute(css_version=css_version, title=escape(title), main=main, root=root, extras=extras, section_links=links))
 
 
 def asset(url, root):
@@ -366,13 +367,15 @@ def build():
     home = '<main id="portfolio">' + "\n".join(sections) + '</main>' + about_view
     write_page(ROOT / "index.html", "Doublsb — Portfolio", home, extras=preview_script + (ROOT / "templates/gallery.html").read_text())
     write_page(ROOT / "about.html", post["title"] + " — Doublsb", f'<main class="profile">{body}</main>')
-    write_page(ROOT / "item/index.html", "Doublsb", '<main class="entry item-detail"><noscript>글을 보려면 JavaScript를 켜 주세요.</noscript></main>',
-               "../", '<script src="entries.js"></script><script src="item.js"></script>')
     for key, entry in entries.items():
         for slug in entry.get("related", {}):
             if f"articles/{slug}" not in entries:
                 raise ValueError(f"{key}: missing article {slug}")
-    (ROOT / "item/entries.js").write_text("const entries = " + json.dumps(entries, ensure_ascii=False, indent=2) + ";\n")
+    payload = "const entries = " + json.dumps(entries, ensure_ascii=False, indent=2) + ";\n"
+    (ROOT / "item/entries.js").write_text(payload)
+    entries_version = hashlib.sha256(payload.encode()).hexdigest()[:10]
+    write_page(ROOT / "item/index.html", "Doublsb", '<main class="entry item-detail"><noscript>글을 보려면 JavaScript를 켜 주세요.</noscript></main>',
+               "../", f'<script src="entries.js?v={entries_version}"></script><script src="item.js"></script>')
 
 
 if __name__ == "__main__":
