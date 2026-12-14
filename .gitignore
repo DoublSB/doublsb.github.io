@@ -80,3 +80,6 @@ __pycache__/
 /article-concepts/
 /hover-concepts.html
 /youtube-preview.html
+
+# Local project harness
+/README.md
