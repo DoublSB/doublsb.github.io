@@ -1,5 +1,5 @@
 ---
-title: '해치웠나(Did we get it) 제작일지 #01'
+title: '해치웠나?! Unity 제작일지 (개발 중단) #01'
 summary: 해치웠나는 조금은 라이트한 SRPG로 제작될 예정이며, 이에 따라 쿼터뷰를 쓰기로 했다.
 source: https://doublsb.tistory.com/97
 category: 개발 일지
@@ -9,15 +9,17 @@ properties:
   원문: https://doublsb.tistory.com/97
 ---
 
+> 이 글은 개발을 중단한 Unity 버전의 제작일지입니다. 게임잼에 공개한 버전은 RPG Maker MV로 만들었습니다.
+
 해치웠나는 조금은 라이트한 SRPG로 제작될 예정이며, 이에 따라 쿼터뷰를 쓰기로 했다.
 
 탑뷰도 물론 나쁘진 않다만, 사용하려고 마음먹은 에셋으로 맵을 돌려보니까 둘의 그래픽 차이가 좀 나서 별로였음.
 
-![](https://blog.kakaocdn.net/dna/mCHQQ/btqM39jOwzK/AAAAAAAAAAAAAAAAAAAAAC5u8cKjHz6UGF830-lZYsADGVUrfBCCKrpTrcim1SFP/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=4WNeRlo45OXuNnDnYEH0jwfnaxM%3D)
+![](../media/b6d1bafb1e32520c.png)
 
 쿼터뷰
 
-![](https://blog.kakaocdn.net/dna/p4nEN/btqM6332nHv/AAAAAAAAAAAAAAAAAAAAAIrrEnU8KnyCw0jrDyWvloersRKgBj3TNKD9haDfx4s-/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=2A0zswrX%2BgMDA2uzonNJOxgXqUY%3D)
+![](../media/51f8705b17c71a27.png)
 
 탑뷰
 
@@ -39,11 +41,11 @@ JSON으로 데이터가 입출력을 할 수 있도록 만들 것이다.
 
 아래는 결과.
 
-![](https://blog.kakaocdn.net/dna/P6c2r/btqM9qqSw9N/AAAAAAAAAAAAAAAAAAAAANtud88wR78lW86RdKSaIoHze3GF-syqM8OQ2b2tMNMI/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=JHYhqXtu61mePpyqziKztlWMvAQ%3D)
+![](../media/1b5a1a96176abbb2.gif)
 
 Create 버튼은 테스트를 위해 랜덤으로 맵 내용만 바꾼다.
 
-![](https://blog.kakaocdn.net/dna/bIlKkd/btqM64PoSzv/AAAAAAAAAAAAAAAAAAAAAD8uCYEoyP8L_C35F8KpTX1LisrhHFRS8Ibe5Yh8vL1E/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=kmn8a9IpKDcW2Burh9Mn6SOHotI%3D)
+![](../media/3db0f18e31a7ae8c.gif)
 
 이후에는 타일 클릭 시 그래픽 변경 및 구조/장식물 올리기 작업을 진행하면 될 것 같다.
 

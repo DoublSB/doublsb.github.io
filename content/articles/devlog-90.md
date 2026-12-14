@@ -55,7 +55,7 @@ public enum State
 
 #2 DialogText Class의 기이한 이름
 
-![](https://blog.kakaocdn.net/dna/T06dH/btqDw4EAjQN/AAAAAAAAAAAAAAAAAAAAAKeJp0kcP7vSJz4hGSUWweNlK9MyRFsyybYfW65-qx1i/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=h4PoK0sG1u%2BWGQGFw50iDrkTUag%3D)![](https://blog.kakaocdn.net/dna/GQmqu/btqDw5wHpWm/AAAAAAAAAAAAAAAAAAAAAOjiizyQhTmjKiPFD_oaoSRMhAwZWD2efzSq0WIk0c-V/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mpB7qEF7yKvqVukTIB0ZHAuea58%3D)
+![](../media/a9563a7c9fac0f29.png)![](../media/8301757292bbe612.png)
 
 - DialogText라는 이름의 모호함
 
@@ -67,7 +67,7 @@ public enum State
 
 - \_originalText의 의미가 없음 >> 삭제
 
-![](https://blog.kakaocdn.net/dna/cmIlem/btqDxJtbuZA/AAAAAAAAAAAAAAAAAAAAAEcLRh3sTA9oast6Bl5FTKXfSqEddI-F-FasXa1nYzVy/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=%2BlPpRBMnBwFNZ10y1DI6uUTVdbw%3D)
+![](../media/40f5ec29aaccd9c4.png)
 
 ---
 
@@ -75,7 +75,7 @@ public enum State
 
 1) DialogData Class
 
-![](https://blog.kakaocdn.net/dna/d8odAZ/btqDyD68veN/AAAAAAAAAAAAAAAAAAAAAHyGPfSix9JywNy4-uftwQWQsjWm_z29B6KsXrCeA7ib/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=a0puOS2FT1kfEldJ2hvw1FCuPG4%3D)
+![](../media/5108a727d158ef74.png)
 
 - Color, Size, OpenTagger, CloseTagger는 데이터 뭉치
 
@@ -83,13 +83,13 @@ public enum State
 
 하는 김에, DialogManager가 Color와 Size를 매번 검사하지 않아도 되도록 get/set을 사용했다.
 
-![](https://blog.kakaocdn.net/dna/dspUIS/btqDvyUepJI/AAAAAAAAAAAAAAAAAAAAANbtWr-Hx0y4quHuIF-itajfISOUPwRxq3NxW7zjaFBR/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=WeY%2BhWE4pIuduy9gAmwGDV%2BmS9c%3D)![](https://blog.kakaocdn.net/dna/vI4sV/btqDyEE0nq3/AAAAAAAAAAAAAAAAAAAAADUclV8Wjpz0T89MGGfnWbOvcO1133XTIUw-l-KV3bTq/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=xdpMC7oIdZNli1S9QON7wvoHa9k%3D)
+![](../media/00f7761171e52a8a.png)![](../media/54a99409bd591089.png)
 
 ---
 
 #4 Show의 긴 매개변수 목록
 
-![](https://blog.kakaocdn.net/dna/md2K8/btqDxub0HXB/AAAAAAAAAAAAAAAAAAAAAPECbN72g9EnasLJE64gsQkhy62bUgbe8Zs07CvMyVst/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hkKQRPO%2FiH7J4x%2FEVZVsStsf7cQ%3D)
+![](../media/c79c2e4073b605e5.png)
 
 많은 변경이 있었다. 기존에는 string, skipable, callback 등의 많은 데이터를 전달했다.
 
@@ -99,11 +99,11 @@ public enum State
 
 DialogData의 필드는 이렇게 정리했다.
 
-![](https://blog.kakaocdn.net/dna/cx2egS/btqDwffvuRa/AAAAAAAAAAAAAAAAAAAAAK9QGcrKE2_ufi6J2T8045RGN8m6tOv9k-UshuILWah0/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=AKiPAbc%2FEABiiWrxK38dQl8Y%2BNQ%3D)
+![](../media/124ba5c1994e335d.png)
 
 생성자 또한 string, skip 여부, callback을 정할 수 있게끔 다듬었다.
 
-![](https://blog.kakaocdn.net/dna/Fdb86/btqDwdWowio/AAAAAAAAAAAAAAAAAAAAAMSq3vLa2S45W4nAEkfu0vCKoTsn4z0vfc0DSdMB-k1s/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=5zo7%2FO%2FkLxbKIBrPi0n7yaoF2Og%3D)
+![](../media/127351550e5d3e20.png)
 
 ---
 

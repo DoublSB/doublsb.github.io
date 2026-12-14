@@ -91,26 +91,26 @@ string 내에서 지정된 문자열을 사용해 명령을 내릴 수 있도록
 
 - 텍스트가 전부 표시된 상태라면, 창을 닫는다.
 
-![](https://blog.kakaocdn.net/dna/bsErRU/btqDmmFbqH2/AAAAAAAAAAAAAAAAAAAAAMwM9PgxpIG_aZGM3NuXmLU22IqbzbB6KKz0vtOE4BSO/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Mb%2BwRGaajmOcUDr3OwJmHAnNlrA%3D)
-![](https://blog.kakaocdn.net/dna/1yHfG/btqDnwmYV3k/AAAAAAAAAAAAAAAAAAAAAGR1BxEjfcaFg4ZCneCPxdG3CGBt0d6H0bOJ7KjGn9s1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Ln%2Bgcqf9d7QWmk0bwIZhjTlTYxs%3D)
+![](../media/1f1fb3b6da8d398a.png)
+![](../media/b0c856a5606cd563.png)
 
 일단은 현재 상태를 체크하기 위한 Enum을 만들었다.
 
 해당 Enum은 현재 Window가 열려 있는지, 텍스트를 출력 중인지, 혹은 입력 대기 중인지 등을 판단할 수 있다.
 
-![](https://blog.kakaocdn.net/dna/bwfpTl/btqDlO237gn/AAAAAAAAAAAAAAAAAAAAAHy4lVwpQqg6unTAGcyhvzpexkFwEGbJHZrqv4Z-bG9b/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=taViceeQARl2e9bmXGhcPOdtYJc%3D)
+![](../media/c1c8fe3aeed33a31.png)
 
 판별을 위해 코루틴의 시작 지점에 state를 변경하는 구문을 넣어주었다.
 
 이렇게 하면 Window를 눌렀을 때, 스킵해야 하는지 창을 닫아야 하는지 알 수 있다.
 
-![](https://blog.kakaocdn.net/dna/bp5Q40/btqDn0VHNdK/AAAAAAAAAAAAAAAAAAAAAOlFR9EEaldJVXSJmovGFWXdqLtMEc1QnbUDBGNUz7Wc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=zw2Qn2PTCFaY0f7U%2Fdxf8h3Lo%2BE%3D)
+![](../media/609721f80f35d3ec.png)
 
 자고로 Enum엔 Switch가 아닌가. Window 클릭 시 해당 함수가 작동한다.
 
 그런데 좀 문제가 생겼다. Hide는 그냥 코루틴을 종료하고 창을 닫아버리면 되는데, Skip은 기능을 변경해야 했다.
 
-![](https://blog.kakaocdn.net/dna/dCCpx6/btqDlOolaGg/AAAAAAAAAAAAAAAAAAAAAFgm-OSXr0tH93ZUY3L9vShDmF2pikMFb9F73fMBrU84/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wvt7RWZ2BL%2FN32YtMbW23L76jDc%3D)
+![](../media/fb66128557c1865d.png)
 
 바로 코루틴을 돌릴 때마다 속도를 조정하기 위해 WaitForSeconds를 사용하고 있었기 때문이다.
 
@@ -122,7 +122,7 @@ Skip 기능은 그럼 SpeakTime을 0으로 놓으면 되지 않을까? 라고 �
 
 말만 들으면 쉽지만, 해당 기능을 위해서는 변경해야 하는 추가 사항이 존재했다.
 
-![](https://blog.kakaocdn.net/dna/SoDo3/btqDogDZIYt/AAAAAAAAAAAAAAAAAAAAAIlOvfk2fPFgwQHkwOXud98WhfZ2-1kVyMl-ZRQPnYXL/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=R9rQI7Dmza6G5uu69jsADoZipkw%3D)
+![](../media/d47745108d3486c0.png)
 
 현재는 명령어를 한 글자를 출력하려 할 때마다 판단하여 처리하고 있었다.
 
@@ -148,7 +148,7 @@ ABCDE/apple/이라고 하면, A B C D E를 프레임마다 출력하다가, /를
 
 그런데 곰곰이 생각해보니 그냥 SpeakTime이 0일 때에는 WaitForSeconds를 작동시키지 않으면 되는 것 아닌가?
 
-![](https://blog.kakaocdn.net/dna/TwnRa/btqDn1AiJhw/AAAAAAAAAAAAAAAAAAAAAPqCFwqfIcDVrl-PL48dlsOxPGEmFd_6kdQiZd-KbKB7/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=9GJoPlE19e8lQ1C3D2Nkz6XJyFA%3D)
+![](../media/6c504454cbfe9985.gif)
 
 해결했다.
 

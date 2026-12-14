@@ -27,9 +27,9 @@ properties:
 
 펀딩 페이지를 여는 것 자체만으로 홍보가 됐다. 펀딩 페이지 방문 수는 6000명 정도였는데, 위시리스트 전환으로 이어지는 비율이 소소하게 있었다.
 
-펀딩 기간인 7월부터 8월까지의 그래프를 보면 ~~그래도 이전보다는~~ 기울기가 상승한 것이 보인다.
+펀딩 기간인 7월부터 8월까지의 그래프를 보면 <del>그래도 이전보다는</del> 기울기가 상승한 것이 보인다.
 
-![](https://blog.kakaocdn.net/dna/cg8U6c/btsJ09Zr1wo/AAAAAAAAAAAAAAAAAAAAAH-VJ1MrGo5xZ2smQQfqo9ehjz_FX59bnU4aArtIa6Hd/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wB2i2ypt7r3Wdd1pKTdHr64ojqo%3D)
+![](../media/2fd7acdbadf9ba1e.png)
 
 2) BIC 참가
 
@@ -39,7 +39,7 @@ properties:
 
 다만 기대하게 만든 것 치고는 출시 퀄리티가 애매해서 실망했을 수도 있었을 듯 ^w^... 업데이트로 해결 중이다.
 
-![](https://blog.kakaocdn.net/dna/dLWOWu/btsJ0CugVZY/AAAAAAAAAAAAAAAAAAAAAEzulpJvtKDZIijVQ1yXtORUsdDsV-4JfqF4PgvjPu8y/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wB19doUwZhwj%2BH8O1%2BthxsX3twM%3D)
+![](../media/c2b7a641eeca285f.jpg)
 
 3) 출시
 
@@ -59,7 +59,7 @@ properties:
 
 2) 트위터 영문 홍보
 
-![](https://blog.kakaocdn.net/dna/Qm1yV/btsJZObaKJt/AAAAAAAAAAAAAAAAAAAAAEXcyQzpjllRu2GxaGOIzmWX_vK2Q2Gpoa_Mibh-bzmC/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Lsazr8z8xnDSA9U9M85nUtwQwfc%3D)
+![](../media/3dec5f5d9b48ed16.png)
 
 조회수가 337이다. 이 이후로 현타가 와서 올리지 않았음.
 

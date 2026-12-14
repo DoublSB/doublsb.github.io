@@ -41,7 +41,7 @@ Emotion의 string 데이터와 sprite 데이터 모두 메타 파일에 저장�
 
 #1 namespace에 관하여
 
-![](https://blog.kakaocdn.net/dna/WB8P2/btqDibjnWnY/AAAAAAAAAAAAAAAAAAAAAL0wsUl4okJGL3ajNNoPmow-TuIVDJAlwoA4ddrj99gD/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=dAYQxZaBYzAt35kIPreqUJHpwLE%3D)
+![](../media/329d1e3c4d49e102.png)
 
 예전에는 namespace의 편리함에 대해 그닥 동의하는 편이 아니었다.
 
@@ -67,7 +67,7 @@ Dictionary는 유니티 내에서 Serializeable한 구조가 아니므로 인스
 
 그래서 key 배열, value 배열 2개를 따로 만들어서 우회하기로 했다.
 
-![](https://blog.kakaocdn.net/dna/cuxZ1k/btqDfBKi3Hn/AAAAAAAAAAAAAAAAAAAAAAOpDvz3_3kVXbbZqIZuf75ie0Ej7BsAo2nrJX52g6U5/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=zjuBJN2QmtQxeUT9YUYJFD1Pri4%3D)![](https://blog.kakaocdn.net/dna/clZDj1/btqDfB4FDHM/AAAAAAAAAAAAAAAAAAAAALrV_w8iShEBHLvIVzSoehrXJKi6pVfVH7urCq7qa3jQ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=cfZ9vSbtY%2FZ38vENau%2FcXXEhT30%3D)
+![](../media/a68d0e7e557b7460.png)![](../media/a64da2060aa7a50f.png)
 
 런타임에서 사용할 때에는 dictionary로 사용할 수 있게 하고, 실제 메타 데이터에는 배열의 형태로 저장되도록 했다.
 
@@ -103,9 +103,9 @@ wiki.unity3d.com](https://wiki.unity3d.com/index.php/SerializableDictionary)
 
 # 4
 
-![](https://blog.kakaocdn.net/dna/buRoWI/btqDj3LuHwO/AAAAAAAAAAAAAAAAAAAAAElAj2VM096WKef0o0rksWdmNhBW11NG3K0g1pDWrnL2/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=YmauLZIxtf0wQbZshF7z%2FmAfZjg%3D)
+![](../media/11eb7efda8007022.png)
 
-![](https://blog.kakaocdn.net/dna/c8l6Kk/btqDhvbjVl0/AAAAAAAAAAAAAAAAAAAAADbfrw1NFNaU2-dhvrGSDUdMsMhsIgMzwZ-0tWbv4AJR/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=uVKSUtK33gILCVQ82QltPvxWkTI%3D)
+![](../media/2577bfbb62b0d4bb.png)
 
 이렇게 해서 Emotion Class를 구현하였다.
 

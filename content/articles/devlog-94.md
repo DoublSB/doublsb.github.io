@@ -51,11 +51,11 @@ unity3d.com](https://unity3d.com/asset-store/sell-assets)
 
 성공적으로 판매자 등록을 마쳤다면, <https://publisher.assetstore.unity3d.com/>으로 가자.
 
-![](https://blog.kakaocdn.net/dna/dr831x/btqEd7M5dmo/AAAAAAAAAAAAAAAAAAAAAMZw7KWqaFzuHR65HZJz_ZNVjAZhQgwa0wxK6DVCfC1R/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=aniQ8lqU2ukqmB5RSRehSMczKho%3D)
+![](../media/56e15a6ac7c220fe.png)
 
 Packages 탭의 Create New Package 버튼을 눌러, 새 패키지를 생성하자. 그러면 아래와 같은 화면이 나온다. (20.05.16 기준)
 
-![](https://blog.kakaocdn.net/dna/bXi2Jv/btqEbaSuLmt/AAAAAAAAAAAAAAAAAAAAAOXWL7BNHJ466DM7_4B_JLu3xMTXM_FYx-xmwmgxMtd7/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=N7MiduxL8Rm%2Br4z639P0aYJebTs%3D)
+![](../media/b06076d0192a5511.png)
 
 **1) Package Detail**
 
@@ -65,7 +65,7 @@ Packages 탭의 Create New Package 버튼을 눌러, 새 패키지를 생성하�
 
 에셋 소개 페이지에 들어갈 내용을 상세하게 입력한다. 여기선 조금 헤멜 수도 있으니 자세하게 소개하겠다.
 
-![](https://blog.kakaocdn.net/dna/byl4YG/btqEbQeVI4a/AAAAAAAAAAAAAAAAAAAAAKIXr2EAsXFjme1oHedqdCKKQoQ_sC81yxCxwwTB6x2b/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=UnNGpcwnU%2B0smvrdChMSQM6aZz8%3D)
+![](../media/51cfc44b21184f43.png)
 
 기본적으로 영어로 된 소개 글 및 비디오/스크린샷을 제공해야 한다.
 
@@ -117,12 +117,12 @@ assetstore.unity.com](https://assetstore.unity.com/packages/unity/asset-store-to
 
 설치하면 상단 탭에 Asset Store Tools 항목이 생기게 된다.
 
-![](https://blog.kakaocdn.net/dna/V3ckq/btqEcUOrcXg/AAAAAAAAAAAAAAAAAAAAANinv4EGWQ6VOvaNpm6I0lMQ5wedRxdBbIb9u4BRHtTa/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=WRhqZGv3xkjrZMoY4ZWIQAqF9i0%3D)
-![](https://blog.kakaocdn.net/dna/Whbla/btqEdkF8zh4/AAAAAAAAAAAAAAAAAAAAADBNqaM5AlhFLAlU7hbtpe48J_AnRzAsW_-wztk-mfhz/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=t2khWCBo8Ij8h5sVFYODQn5kKho%3D)
+![](../media/ac6291abd1b272ab.png)
+![](../media/55f67d4a3a1774c2.png)
 
 Package Upload 항목을 클릭하면 윈도우가 뜨게 될 것이다.
 
-![](https://blog.kakaocdn.net/dna/YQv2m/btqEd9qBvZ0/AAAAAAAAAAAAAAAAAAAAAGhfzyLWmDLFj25dBM-7Yc12_Xh1feNxVpsOIRdqUcQ8/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=FLr3Lo%2BJ%2BzvuaE1zwuE2KdroCnM%3D)
+![](../media/af22411053ab5c4e.png)
 
 1) 패키지 등록에서 작성했던 프로젝트를 선택한다.
 
@@ -136,7 +136,7 @@ Validate Package가 Optional이라고는 되어 있지만, 중요하다고 본�
 
 에셋에 필요한 항목들을 점검할 수 있도록 구성되어 있다.
 
-![](https://blog.kakaocdn.net/dna/cto9PX/btqEdxLZ40n/AAAAAAAAAAAAAAAAAAAAAL1Dt_P3OlSZADZQv_OE_MqM3S6_2pePPd_UHJhqdh2U/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=6ymQgZVGUhT35bGG3D5cfIw2wpU%3D)
+![](../media/e2d8c413b4ac3039.png)
 
 Errors가 하나라도 있다면 꼭 체크해보는 게 좋다.
 
@@ -144,10 +144,10 @@ Errors가 하나라도 있다면 꼭 체크해보는 게 좋다.
 
 모두 확인했으면 Upload 버튼을 누른다. 그러면 에셋 제출 페이지에 패키지가 업로드되어있는 것을 확인할 수 있다.
 
-![](https://blog.kakaocdn.net/dna/chSt9r/btqEd7TRsoZ/AAAAAAAAAAAAAAAAAAAAAMl0B8ZbEQJu0Jl5oI_gJMBlzyziqvOC3tMPWr0cnaOk/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=asmWpBG2Q0Wh%2FYgSpKHIoBkNdLU%3D)
+![](../media/31689af27ad9887c.png)
 
 여기서 Package Tests 아래에 있는 Edit 버튼을 눌러, 플랫폼 문제는 없는지, 버전 호환 문제는 없는지 등을 작성해준다.
 
-![](https://blog.kakaocdn.net/dna/bKfKFM/btqEbvaYt76/AAAAAAAAAAAAAAAAAAAAAK3KVyZXIn9WL6mypKo_SZnXbAKo3pnS-I9lw6vbSB8W/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=M%2BsmszNbfCl8SNpzm3siCv5BGQQ%3D)
+![](../media/221a5ab6e69f9581.png)
 
 그리고 페이지의 맨 아래로 내려가서 Submit 버튼을 누르면 에셋 제출이 완료된다.

@@ -1,6 +1,6 @@
 ---
 title: '[암살 말고 암선행] 어떻게 만들었나'
-summary: 오랜만에 게임잼으로 알만툴 개인작을 냈다.
+summary: 1인 게임잼에서 AI를 맵 구상과 NPC 기획에 활용하고 일러스트와 코드를 직접 만들었다.
 source: https://doublsb.tistory.com/169
 category: 개발 일지
 order: -90
@@ -31,7 +31,7 @@ properties:
 
 2주 동안 만들 수 있는 게임 규모 설정과 일정 관리를 위해 Notion과 Trello를 사용했다.
 
-![](https://blog.kakaocdn.net/dna/bCMnPH/btsFmjNpKWd/AAAAAAAAAAAAAAAAAAAAAIMCIHhenaAw7ndu-USMUygr23zXQop4zugusj5eUWHS/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=xzV3mfdPwKzduCvnrYmTCA4moFc%3D)![](https://blog.kakaocdn.net/dna/Vj4Vq/btsFqYgSioC/AAAAAAAAAAAAAAAAAAAAAFYGT8Pdh1M2aRDD4S1NKLAyYX6bimkCdkVx-9hPkJ7f/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=OO4iezEJsu8UpAjIxjLJfmsDlCk%3D)
+![](../media/bf530cd69a6b0d83.png)![](../media/c2dcedbeda9671fd.png)
 
 Trello와 Notion
 
@@ -57,7 +57,7 @@ NPC 개발은 하나 당 뽀모도로 8타임을 기준으로 잡았다. 여기�
 
 - NPC 로직 만들기 (4 타임)
 
-![](https://blog.kakaocdn.net/dna/013Nh/btsFuMmETPv/AAAAAAAAAAAAAAAAAAAAAIUb6dw5pD_zszDttYtodLDJMUaxEPzPgY9WnH3kwzH_/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=bgZYhIGIWFTirdJl%2BJTLAGfHDxg%3D)![](https://blog.kakaocdn.net/dna/boftsT/btsFpRoWoCF/AAAAAAAAAAAAAAAAAAAAANFLg9ScctHThI8vgMMdGn0BXZ2vyeBfeY4RztDLj7SY/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=K%2FFKPOfUVs6Zu%2Bh%2B%2FVJF9pd19h0%3D)
+![](../media/f3e738dc55efd7a1.png)![](../media/667dc6abd1a1a494.png)
 
 첫번째로 완성된 NPC, 아리아 블레이즈
 
@@ -85,7 +85,7 @@ NPC 개발은 하나 당 뽀모도로 8타임을 기준으로 잡았다. 여기�
 
 #### 1. 맵 컨셉 아트 만들기
 
-![](https://blog.kakaocdn.net/dna/bFucQ8/btsFnVSSVyT/AAAAAAAAAAAAAAAAAAAAAH6gD4XmkAW12n1F-14bGjErneJvZpgc0YsOwCodO-sk/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=5HXb%2FA8n4Y5Hdv3Gky7lRxdNW40%3D)![](https://blog.kakaocdn.net/dna/wAD9F/btsFmmci1aG/AAAAAAAAAAAAAAAAAAAAAKVMoqhLRSIkUkqQNtZZ88tGsPHuzXhYMNZxXvLf1To-/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=E84MepsVXW7SedeXdf1681F70jU%3D)
+![](../media/a69627163e64b689.png)![](../media/ecb6732bb8321a28.png)
 
 컨셉 아트를 만들고 참조하기 (실제로는 저 그림은 아니었음)
 
@@ -97,7 +97,7 @@ NovelAI에서 'fantasy, background, library, 16bit sensation, top-down' 등의 �
 
 #### 2. 타이틀 이미지 만들기
 
-![](https://blog.kakaocdn.net/dna/bRVlWw/btsFnV6tcV2/AAAAAAAAAAAAAAAAAAAAAB2OB1a0xWORCqGquVu-ahLRqFCln-1CgKYSJdpwEa0B/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=A04gEUABMRij1hJusx3sEZ0%2FV1c%3D)![](https://blog.kakaocdn.net/dna/2bWgi/btsFsofmUGf/AAAAAAAAAAAAAAAAAAAAALWeAzayXen7byMuFO8IFIdrE1fB7Czmg2fiUkxfXoIs/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=x0jmvfr75g4EHVWiZV%2FOXeOcxfo%3D)![](https://blog.kakaocdn.net/dna/dfbtrJ/btsFsoTVNeb/AAAAAAAAAAAAAAAAAAAAAPWccvkCEqrmGI4d76vfGYCeD0nS5uZPvN5LYK8ECyuZ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mlkv%2B0x9ASqYKayG2qTfFwVJoD4%3D)
+![](../media/9279b77b507d1dbf.png)![](../media/3e6a4156af0afba4.png)![](../media/66d39955c9894f7f.png)
 
 지난 작품들을 돌아봤을 때 내가 또 못 만드는게 하나 더 있는데, 그건 바로 타이틀이다.
 
@@ -107,7 +107,7 @@ NovelAI에서 'fantasy, background, library, 16bit sensation, top-down' 등의 �
 
 'fantasy, background, town, 16bit sensation, sunshine, hiding, roof, shade' 태그를 사용했다.
 
-![](https://blog.kakaocdn.net/dna/bGelj9/btsFsmWbOog/AAAAAAAAAAAAAAAAAAAAANaqStVF2bGemRsQntrTMXjyePmLI3si0oB1uZhe2T5K/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=XPri0KJt6pMOskmmU7hCeNZ9AkQ%3D)
+![](../media/05bc08e86c6d6bc2.png)
 
 밝은 배경의 뒤에 숨은 어두운 형체 같은 느낌을 원했으나,
 
@@ -125,7 +125,7 @@ NovelAI가 그려준 배경과 캐릭터가 떠 보이는 바람에 'hooded cloa
 
 이름, 성격, 서사, 로직을 만들 때의 힌트를 많이 얻을 수 있었다.
 
-![](https://blog.kakaocdn.net/dna/botUgX/btsFuKPUg30/AAAAAAAAAAAAAAAAAAAAADswrY4h3FHvRFIpTbvBAWNbt94xCW8f-t33Jx7q7KlN/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=qfLW35PnbUUVkrYVVs%2BHZUQCf4w%3D)
+![](../media/5dec919c3af212c7.png)
 
 GPT에게 1차 기획시키기
 
@@ -145,7 +145,7 @@ GPT한테 노래 가사 생성을 맡기고, 저작권이 풀려 있는 [공유�
 
 양지웅님의 [Loveless](https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13366544&menuNo=200020)를 선택해서 듣기 좋을 만한 멜로디를 흥얼거리며 불렀다.
 
-![](https://blog.kakaocdn.net/dna/btFSih/btsFm7eScFA/AAAAAAAAAAAAAAAAAAAAABx7q6p2J1WfYqHjK8kI51J5NVEpYIJXTH30gAyqYk8L/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=3v4cXrqjyjCAzJxJ3xRBEmBddmI%3D)
+![](../media/add44db4e88f4e49.png)
 
 문제는 믹싱이었는데, 녹음실에 간 것도 아니라서 일반 헤드폰으로 녹음했고 ^O^...
 
@@ -173,7 +173,7 @@ doublsb.tistory.com](https://doublsb.tistory.com/168)
 
 제일 재밌었던 파트다. 본업인지라 개발은 익숙하고 즐거울 수밖에 없다.
 
-![](https://blog.kakaocdn.net/dna/b4t5Zt/btsFobuw7Bl/AAAAAAAAAAAAAAAAAAAAAE4BUeJtThiIzHLDvvAEaeg2xQ89bcRPL9JPSE8lQy8j/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=GlR%2F68y2aa5Lb69EIe3w558nvTg%3D)
+![](../media/b819448a1ec6a16f.png)
 
 개판인 커밋 로그
 
@@ -195,7 +195,7 @@ RPG MV의 또다른 장점을 이용해, 엔진의 모든 코드를 뜯어보며
 
 이번 프로젝트의 특이한 점으로, 플레이어가 이동할 때마다 NPC가 특수한 행동을 할 수 있게 구현했다.
 
-![](https://blog.kakaocdn.net/dna/rGmg2/btsFm9cFtk3/AAAAAAAAAAAAAAAAAAAAAMJxhX0sIUz4YSLbW1ReljOW-Z3x3VKDNJEBuf3Jgk5E/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=taR%2BQqJsFFSiDKc4N7aDALz6xIs%3D)![](https://blog.kakaocdn.net/dna/sbEXo/btsFocNKqha/AAAAAAAAAAAAAAAAAAAAALoeKqn1g9Deeq8rbCoMR9ETWurqYiaQoKaomXXlsqxd/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ksHtTSnhtKEbAsfiPQpiRbtUUBg%3D)
+![](../media/d7e9f55c5eefae1e.png)![](../media/68cd47341a1f1d53.png)
 
 이벤트 페이지에 적힌 내용들은 플레이어 이동 직후 한번씩 수행된다.
 
@@ -207,13 +207,13 @@ RPG MV의 또다른 장점을 이용해, 엔진의 모든 코드를 뜯어보며
 
 콘텐츠는 맵의 이벤트에 구현하고, 시스템은 커먼 이벤트에 구현하는 식으로 작업했다.
 
-![](https://blog.kakaocdn.net/dna/cyg4nG/btsFuMAbYjS/AAAAAAAAAAAAAAAAAAAAAE9f05czlOtWMSYy_T1VQrsMReRuJIeUFia1KH3sZ6Kr/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=9T35hmIFbsoFee1nEYgWgtAxwtU%3D)
+![](../media/1c949efc6ba40a3e.png)
 
 뒤늦게 궁금해서 확인해보니 작성한 전용 플러그인의 줄 수가 1000줄이 넘는다.
 
 괜히 시스템 구현할 때 오래 걸린 게 아니었구만. 결과적으로는 아래와 같은 시스템을 만들어냈다.
 
-![](https://blog.kakaocdn.net/dna/dEr9Tp/btsFspk1Q9B/AAAAAAAAAAAAAAAAAAAAAIaaFLNfyYJ-3D1JHMsXr1SofVqOge7BH8PQQ5fIsc4D/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=cOjVnOhPcuWz5cDZ1zEevL0nfJw%3D)
+![](../media/a0433df8dc1a3215.gif)
 
 등 뒤에 포션 놓고 발견하게 만들기
 

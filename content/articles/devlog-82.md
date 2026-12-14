@@ -29,7 +29,7 @@ properties:
 
 #1 PropertyDrawer 상속 받기
 
-![](https://blog.kakaocdn.net/dna/bycXTu/btqDk5v3H6C/AAAAAAAAAAAAAAAAAAAAAI5qdeTtyW5O-T4QuOGc2YBTr6EGTyOPOmS-k0dznlgu/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=3OChBQ0kl6snOSQXDHrOMTtWc60%3D)
+![](../media/9e127e46dd536240.png)
 
 Custom Editor와 같이, Property Drawer를 사용하기 위해서는 비슷한 방식으로 상속을 받으면 된다.
 
@@ -43,7 +43,7 @@ Custom Editor와 같이, Property Drawer를 사용하기 위해서는 비슷한 
 
 #2 시작
 
-![](https://blog.kakaocdn.net/dna/U61Vr/btqDjHpcl63/AAAAAAAAAAAAAAAAAAAAAFA6h9w820n7UjplS8Rd74n4pFe8S1dyZybu4J3-C5Mj/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=22L3miH%2BCu7RF9AhhF49pYZscU0%3D)
+![](../media/5bfb77ff95ed2e2a.png)
 
 PropertyDrawer에서는 BeginProperty와 EndProperty를 처음과 끝 부분에 호출해주어야 한다고 공식 문서가 그랬다.
 
@@ -55,7 +55,7 @@ PropertyDrawer에서는 BeginProperty와 EndProperty를 처음과 끝 부분에 
 
 기획이 나와야 그대로 코드를 짤 수 있을 것이다. 내가 원하는 건 다음과 같은 모양이다.
 
-![](https://blog.kakaocdn.net/dna/cijPcf/btqDiaZTiwy/AAAAAAAAAAAAAAAAAAAAAApWpnM3j56tukHcFcnqgOiSmrWP4BlqtbCXPDG-Iwb5/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=PZFqoN9I62NrTf2vcYBxata2DwM%3D)
+![](../media/fc606603d554cc2a.png)
 
 Size를 입력하지 않아도 Add를 통해 추가할 수 있도록 만들고 싶었기 때문에, 리스트 맨 아래쪽에 TextField와 Add 버튼을 구상했다.
 
@@ -69,13 +69,13 @@ Size를 입력하지 않아도 Add를 통해 추가할 수 있도록 만들고 �
 
 1일 1커밋을 하기 위해서는 적어도 12시가 넘어가면 안 됐기 때문에 (...) 오늘의 수확을 정리하려 한다.
 
-![](https://blog.kakaocdn.net/dna/coXp8r/btqDjdIKVbJ/AAAAAAAAAAAAAAAAAAAAAOHui2wRKHTEUUu6Po7UtvzMuOcGQBmhmI8ewavfV6VT/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=X8cBhLGsMy3NhVv4Y7Eeoqa%2FOAY%3D)
+![](../media/ae80dad533b4a9c7.png)
 
 정보를 찾느라, \_emotion의 value만 출력해본 사진이다. 아무튼 값을 연동하는 방법은 알아냈으므로, 이를 응용하면 될 것이다.
 
 - Serialize Property 값 가져오기
 
-![](https://blog.kakaocdn.net/dna/cwKvWY/btqDiFFmrLF/AAAAAAAAAAAAAAAAAAAAAKwsqZZaTFfI1EmyCWFGw4NqcKsH5lWovHuz1OeRjbEa/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=r6yR3xG2JybF58uGCXTOhKRk898%3D)
+![](../media/c3b2e084410b6ada.png)
 
 OnGUI에서 파라미터로 넘겨받은 property에서, property.FindPropertyRelative("값 이름")을 사용하면 된다.
 
@@ -83,7 +83,7 @@ OnGUI에서 파라미터로 넘겨받은 property에서, property.FindPropertyRe
 
 - 가져온 값 보이기
 
-![](https://blog.kakaocdn.net/dna/s3lh0/btqDliPu41a/AAAAAAAAAAAAAAAAAAAAAFwevUw4nVfmzvgv6jYpVBybopV2TQxQmXkGaghk0Om8/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=O3uXH4lpn3bML7UZYFhm10EsqbQ%3D)
+![](../media/fbb6971333ccb1dd.png)
 
 EditorGUI.PropertyField(Rect, SerializedProperty)를 호출하면 된다. 이렇게 하면 값에 맞는 형식으로 출력할 수 있게 된다.
 
@@ -105,7 +105,7 @@ for (int i = 0; i < _emotion.arraySize; i++)
 
 - PropertyDrawer 크기 늘리기
 
-![](https://blog.kakaocdn.net/dna/c9524G/btqDk5CRT23/AAAAAAAAAAAAAAAAAAAAAI2mmd7yQzYD1I7Esr6vBrZjHU49rRxA1aB1nmxsHNci/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wUmqxkYcHsNo%2BGHFWY3CFqm2MJE%3D)
+![](../media/6460aca258a04dfa.png)
 
 표시한 사이즈의 길이를 늘리기 위해서는, GetPropertyHeight를 오버라이드하면 된다.
 

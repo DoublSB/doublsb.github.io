@@ -9,13 +9,11 @@ properties:
   원문: https://doublsb.tistory.com/184
 ---
 
-![](https://blog.kakaocdn.net/dna/mEsTM/dJMcafyn7Cl/AAAAAAAAAAAAAAAAAAAAADU9bCQrdNUnI2pB_z9KHd797hRiU7XMnmVHV33OcfYy/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=zZ2h1smhEzvjUfvoTikIAYwlmvk%3D)
-
-## 
+![](../media/fa7c7fb4f442ca1b.png)
 
 ## 어떻게 일을 꾸몄나
 
-오랜만에 개인 작품을 내고 전시까지 했다. (~~그렇다곤 하는데 1년에 하나씩은 내는 것 같다~~)
+오랜만에 개인 작품을 내고 전시까지 했다. (<del>그렇다곤 하는데 1년에 하나씩은 내는 것 같다</del>)
 
 Out of Index 2025, 즉 실험 게임 페스티벌은 3년만에 열렸다. 2019년에 관람객으로 참여했을 때 너무나도 즐겁고 인상 깊었기에, 접수를 받는다는 소식을 듣자마자 득달같이 달려들었다. 개발 동료로는 나를 OOI에 처음 데려가줬던 챠로를 영입했다. 소꿉친구면서도 같이 프로젝트를 한 적이 한 번도 없어서 벼르고 있었는데, 마침 좋은 기회라고 생각했다.
 
@@ -64,7 +62,8 @@ Out of Index 2025, 즉 실험 게임 페스티벌은 3년만에 열렸다. 2019�
 
 클로드랑 대화하면서도 녀석의 말을 대부분 무시하면서 내 말만 하고 있는데, 원래 AI랑 대화하면서 하는 기획이 다 그런 것 같다 (...)
 
-더보기
+<details markdown="1">
+<summary>클로드와 나눈 게임 기획 대화</summary>
 
 [나]
 
@@ -584,12 +583,14 @@ FOMO 효과로 플레이어 유입 증가
 죽거나 이기면 랜덤한 세개의 블럭 중에서 하나를 선택해서 놓을 수 있다   
 마리오에서 나오는 것처럼 슈퍼 점프 블록이라던가, 방해 불꽃을 쏘는 포대???라던가 그리고 일정 시간 이상 밟으면 잠시 사라지는 블록이라던가, 아무튼 그런 특수 블록들도 포함해서 만들어야 해.
 
+</details>
+
 이렇게 기획을 머릿속에서 정리한 뒤에, 트렐로를 만들어서 작업 상황을 서로 관리했다. 방금 캡쳐한 거라 작업이 대부분 완료 탭에 들어가 있다. 그거 말고는 뭐... 늘 하듯이 데이터 시트 만들고, 번역 시트 만들고 기본적인 프로젝트 세팅을 했다.
 
-![](https://blog.kakaocdn.net/dna/wwUdY/dJMcachmh45/AAAAAAAAAAAAAAAAAAAAAOrIxDLA8gqomPTyxLLxJVdJE4yZu9O94EKzxS1Q77gw/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wUYUKpnZEDzhrJsD8y3wP2AZimY%3D)
+![](../media/f92be7b508b8be50.png)
 
 
-![](https://blog.kakaocdn.net/dna/pEIyD/dJMcac2GOPZ/AAAAAAAAAAAAAAAAAAAAAPDR0C6JRqeNlGjZeOtkNcDqeE5TgtGySkIhAEY_Wy6a/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=gPYTQ5kCOyq30pJECfEl5tNrP9M%3D)![](https://blog.kakaocdn.net/dna/szXvk/dJMcaiV8A85/AAAAAAAAAAAAAAAAAAAAAK_HoXSPpo-skaB6A7EETZriONJRvncZW7sMFzNkF0no/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Jts0ifxmBvhH65geKR%2B%2BFEv8ZbY%3D)
+![](../media/7a91e3fe57fcccc6.png)![](../media/0f0ff53257640f88.png)
 
 개발 뉴비였던 6년 전과는 다르게 과정은 빠르게 진행되었다. 원하던 기획을 두 달 정도 걸려서 완성했으니까. 제출 당시의 빌드는 퀄리티가 훌륭하지는 않아서 선정이 안 되더라도 좋은 경험이었다고 치고 출시하고 끝내려 했는데, 다행히 뽑혔다는 메일이 왔다. 아마 실험 게임 페스티벌이라는 의도에 잘 맞는 기획이라서 그랬던 것 같다. 이후에는 전시를 위한 폴리싱을 이어 나갔다. 챠로는 플랫포머의 조작감과 물리 시스템을 다듬어 나갔고, 나는 전시용 소셜 시스템을 더 디벨롭했다.
 

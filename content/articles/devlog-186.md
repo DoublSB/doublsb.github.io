@@ -1,6 +1,6 @@
 ---
 title: AI랑 홈서버 구축하기
-summary: 자정 넘어서까지 이 짓을 하고 있다는 게 어이가 없어서, 식기 전에 정리해두려고 한다.
+summary: 미니 PC에 홈서버를 꾸리고, 옵시디언의 밀린 할 일을 챙겨 주는 AI 위젯을 만들었다.
 source: https://doublsb.tistory.com/186
 category: 개발 일지
 order: -100

@@ -13,11 +13,11 @@ properties:
 
 사실은 조합을 어떻게 주어야할지에 대한 답이 안 나와서 미루고 있었음. 어쨌든 해결했으니 결과부터 보자.
 
-![](https://blog.kakaocdn.net/dna/cl3AZW/btqQ1NQCFos/AAAAAAAAAAAAAAAAAAAAAKf22ALvmG7MeygFLGBZHxTiXpRwLRokyELG4E82S3Fj/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=S%2FIoFp3MssfBtuDV7GjnwXUrYo8%3D)![](https://blog.kakaocdn.net/dna/edMAG3/btqQUYMpYEc/AAAAAAAAAAAAAAAAAAAAAJjKdPyIRTxPmpiErlgow8JWIvthrCMXMZ14-5YHD7_J/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Jl0pOK18X9DWuy4trwIRqokqgj8%3D)![](https://blog.kakaocdn.net/dna/dkamZ4/btqRawz3wTV/AAAAAAAAAAAAAAAAAAAAAJRCII8gZfUV8nrL_hMBO2UIG9J1Kzd5QGSS_iM0YAfB/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=4srIZbHW5XBaAdQVecfWLjXLQ2U%3D)
+![](../media/4a3989b3d2770bcb.gif)![](../media/4daa53b2b6a60d92.gif)![](../media/570d7c09d04a3d3e.gif)
 
 조합 맞추기 시스템을 만들었다. 닉네임은 실제 사이퍼즈 닉네임이므로 불투명도를 0으로 해서 가려 놨음.
 
-![](https://blog.kakaocdn.net/dna/4A0Ko/btqQ57HLvDs/AAAAAAAAAAAAAAAAAAAAAKc5Z4RdT_hr5SmuSSe7vSoqHbJRl9sxDh_zI8YGAu8y/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=AS7M4bBTvuzcaB6KxKWjF7kip%2FU%3D)
+![](../media/894cd0f97e6ee621.png)
 
 기존 앱에 추천 조합 보기 토글이 생긴 것을 확인할 수 있다.
 
@@ -29,7 +29,7 @@ properties:
 
 물론, 함수로는 가능하게 만들었다.
 
-![](https://blog.kakaocdn.net/dna/B8Fvc/btqQ3hxaJzI/AAAAAAAAAAAAAAAAAAAAAOkebi43cufTnq7Ksd6SMZ_RE9si55Cg3o0G7lcihLqq/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=lVe9MQn1wcpgeml4bJmq9mfPEhE%3D)
+![](../media/e0ee4233d18d7bdb.png)
 
 이렇게 각 포지션에 인수를 주고, 유저그룹을 전달하면 조합이 배치된 유저그룹을 리턴하는 방식이다.
 
@@ -61,7 +61,7 @@ properties:
 
 ex) A는 B를 커플 유저로 등록했으나, B 유저를 확인해보면 A가 등록되어있지 않음
 
-![](https://blog.kakaocdn.net/dna/6thp5/btqQZxndH9z/AAAAAAAAAAAAAAAAAAAAAFRMltXrzYUMM6JPR6vtW96x7AzI4S7N9Ys52qRGVMbF/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=vfuFJHOPmRSisfSu9259DTmYUDc%3D)
+![](../media/1a3aae7caff0de12.png)
 
 이건 사실 UserData 하위에 List<string>으로 커플 유저를 설정하게 해 놔서 생긴 문제다.
 
@@ -81,7 +81,7 @@ UserLovers를 아예 UserData 상위로 빼서 관리하거나, 아니면 등록
 
 아 그리고, 앱 아이콘은 그렸다.
 
-![](https://blog.kakaocdn.net/dna/xjyPO/btqQXAEwgBp/AAAAAAAAAAAAAAAAAAAAAJ9vHJkXhO2LEbVc9OTd6-536KnOgpLVCgJVTkZgHKcj/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=221v15VB%2Fe9d%2FTvca%2BpdX5%2B1nVg%3D)
+![](../media/f35d3e0935a7d323.png)
 
 파티 메이커에 맞는 사이퍼가 누구일지 한참 고민했는데, 대부분의 캐릭터가 험악하거나 인상이 좋지 않은 아이들만 있다는 것만 깨달았다 (...)
 

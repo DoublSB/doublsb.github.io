@@ -128,7 +128,7 @@ properties:
 
 위에서 언급한 스노우볼을 굴려서 무슨 일이 일어났는가? 5월 20일부터 출시 전까지의 마일스톤을 알아보자.
 
-![](https://blog.kakaocdn.net/dna/bfG4eU/btsJVWsZDpl/AAAAAAAAAAAAAAAAAAAAAKKHU4tFrKU-TnpxMCWja0A9COx4PSG_vnQC-GKGQFFC/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=R2FKG8shc3Af2CTUBkbCpP4eM%2Bo%3D)![](https://blog.kakaocdn.net/dna/S6sy7/btsJV9ev1Rv/AAAAAAAAAAAAAAAAAAAAAHsj04VL2s6pIxNsjMgysCSu3XmVa4kx5NMezD7CsgQu/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=nZxN9b5nMigu8E4q7a22a2eDjfk%3D)
+![](../media/3293c5bc04367a10.png)![](../media/b98537c67823e8ed.png)
 
 음... 그만 알아보자. 너무 열심히 살았다.
 

@@ -35,7 +35,7 @@ properties:
 
 **- 공유 기능 만듬**
 
-![](https://blog.kakaocdn.net/dna/qfjPg/btqS3JThnwu/AAAAAAAAAAAAAAAAAAAAAOcfoUH5AsRHkgEZvlaLTbtxjvdeJh5-A1-co7sV5QjL/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=u%2Fu%2FiEmCGKBcpnYapzMrVyw%2F77c%3D)![](https://blog.kakaocdn.net/dna/q3noz/btqS4MhVfW3/AAAAAAAAAAAAAAAAAAAAAMBQCXpP92Pk30-CZirjere5ZpI7IkIM-lQWwSUD2T0t/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=RzYmskqkyhdaVZF1Bp2yjFV3bgA%3D)
+![](../media/9c9cc32787a26afd.jpg)![](../media/3b0417fdb7ca82a2.jpg)
 
 매칭 완료 시, 공유하기 버튼을 누르면 매칭 결과를 캡쳐해서 SNS에 공유할 수 있도록 만들었다.
 
@@ -49,7 +49,7 @@ properties:
 
 **- 앱스토어 업로드용 배너 만들기**
 
-![](https://blog.kakaocdn.net/dna/17LRj/btqS3IMtdLy/AAAAAAAAAAAAAAAAAAAAADSF3t3XwvtdebN360BOzWRlHp_KD969VMXQYdsSce8e/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=bxk4ErqVj902q2TKVZ35b3RKeTU%3D)
+![](../media/aaed57df39ebad78.png)
 
 앱 아이콘을 재사용해서 간단하게 해결. 으윽.
 
@@ -59,7 +59,7 @@ properties:
 
 관련해서 app-ads.txt를 설정하기 위해 개발자 웹사이트를 구축해야 하는데, WIX로 구축하기로 했다. 귀찮군.
 
-![](https://blog.kakaocdn.net/dna/bCqcKD/btqS6YONvzC/AAAAAAAAAAAAAAAAAAAAAKFZNm3JI0TRExBzCWgDmHo8LsP0enhK1TEVM3Ww64PA/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Iiqny2uUt%2FpIenwmINYX4eNj9u8%3D)
+![](../media/7784d0e6d0f130b3.png)
 
 하단에 광고가 달린 모습
 
@@ -101,7 +101,7 @@ properties:
 
 ---
 
-![](https://blog.kakaocdn.net/dna/c7MAIv/btqS4LIWpJT/AAAAAAAAAAAAAAAAAAAAAKtyTAnJi9o4mBV9cDmuycy1qPceSExU8x3ED5gdbGhK/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=OfwsTaTBum%2B%2F1oRGyVki3c%2BfZQY%3D)
+![](../media/21b4475f851b1317.jpg)
 
 아무튼... 테스트는 잘 끝났고, 이제 마지막 검토만을 기다리고 있다.
 

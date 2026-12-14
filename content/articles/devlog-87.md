@@ -35,11 +35,11 @@ Show("/emote:Sad/나는 이제 웃을 것이다./emote:Happy//sound:haha/ 하하
 
 이렇게 하면 "하하"가 출력될 타이밍에 'haha'가 재생된다.
 
-![](https://blog.kakaocdn.net/dna/9crhq/btqDsNJjUBO/AAAAAAAAAAAAAAAAAAAAAJjww_A3YP2W0cBZNk89ZK15dWEmWQOlb_FKGpaT2a99/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ST1TndIU3DbBR7O%2FOaj%2FUg0a9yY%3D)
+![](../media/6ab554c67973d422.png)
 
 여담으로, 해당 스크립트 내에는 Play\_ChatSE와 Play\_CallSE가 따로 선언되어 있는데, 왜냐하면 동물의숲이나 언더테일과 같은 텍스트 재생 효과음을 내고 싶었기 때문이다.
 
-![](https://blog.kakaocdn.net/dna/cPihnO/btqDpglGP9Q/AAAAAAAAAAAAAAAAAAAAAF7G8UYOn3sjTatVrpr3nSrVDlFs8UioJlQDZT73UL8o/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Gq16GYpeuAFLVa3TMG3gpwkjK5A%3D)
+![](../media/5a9c3caf249a7a01.png)
 
 캐릭터 스크립트에서 인스펙터에 매핑하면 사용할 수 있으며, Chat SE는 한 글자씩 나올 때마다 해당 배열에 있는 사운드 중 하나가 랜덤으로 재생된다.
 
@@ -53,11 +53,11 @@ Call SE는 특정한 때에 낼 수 있는 효과음으로, Show 내에서 /soun
 Show("/emote:Sad/나는 지금부터 랩을 한다. /emote:Normal//speed:0.02/\n난비트를비틀어재껴버리는서브미션챔피언", character);
 ```
 
-![](https://blog.kakaocdn.net/dna/0FppP/btqDvihxnov/AAAAAAAAAAAAAAAAAAAAADVnRnIEI_irIqltmKW8P_ifU4hggiZ0WjEz_Fs8K8c1/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=OzBhioxzzf9rhUPSujSLZSKRi1g%3D)
+![](../media/0357fbfebba857fe.gif)
 
 뭐어... 텍스트 재생 속도를 바꾸는 커맨드이다. 어렵지 않았으므로 패스.
 
-![](https://blog.kakaocdn.net/dna/zh1Z3/btqDsbqauqv/AAAAAAAAAAAAAAAAAAAAADxAQ_FO1KKbHzv4P1xSn-LICvL2fyd4-lRc4Hh7BImD/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=UASEucTqCt15rotxk6A3pPo%2FQZM%3D)
+![](../media/07f5cc5871b9c606.png)
 
 ---
 
@@ -65,23 +65,23 @@ Show("/emote:Sad/나는 지금부터 랩을 한다. /emote:Normal//speed:0.02/\n
 
 음.. 이건 Show에서 불러올 수 있도록 했다.
 
-![](https://blog.kakaocdn.net/dna/c1MPLx/btqDp1Pmmk6/AAAAAAAAAAAAAAAAAAAAAIDClJg5b0vH932_jGR4MMwlSMfHldtlQe4mFYfK3dc6/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1iQshpTf0awvXTxZP1tbo2RDodA%3D)
+![](../media/593c1d505f0dbdd2.gif)
 
 덤으로 Show에 callback도 붙여서, 대화창이 Hide가 되었을 때 함수를 실행할 수 있도록 했다.
 
-![](https://blog.kakaocdn.net/dna/81vki/btqDviaL100/AAAAAAAAAAAAAAAAAAAAAPDjWhtCwGr_zUG347ztAH5Sow1sAPj_34bH7PV12Tkc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=IpbjY9c1yhyPgEgIdpK7N8LtAmA%3D)
+![](../media/dcbcf37d7cf4ca88.png)
 
 구데기적 방법이지만 이렇게 할 수 있다.
 
-![](https://blog.kakaocdn.net/dna/bFb21R/btqDqjvsVxn/AAAAAAAAAAAAAAAAAAAAAEkrJ-6A46zj6AT68Fom7z_T6hG5nr9E690RN8Wp90Gc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=gbb0VfG7v4NYx4MdwjqTk1boIQs%3D)
+![](../media/fcd953cb3357b47a.png)
 
 ---
 
 #4 상호작용을 해야 다음 텍스트로 넘어감
 
-![](https://blog.kakaocdn.net/dna/dKaC0r/btqDpe9iifN/AAAAAAAAAAAAAAAAAAAAADgLEPClHyt-yXP4A2j76wccXDA1_JJaJbB-tEo8SbpN/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=VRc%2Ba5rPv%2FaA9IHrUloEm1mZPxY%3D)
-![](https://blog.kakaocdn.net/dna/dBA7zL/btqDsaLCvcH/AAAAAAAAAAAAAAAAAAAAAFqhtZ5IXJcSW_PbTHps8E8BOa6ee5iyWFk1ZvjbYM9n/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ylvqkF3l80mfrbI9d7HHoF4jwnk%3D)
-![](https://blog.kakaocdn.net/dna/puFvY/btqDupOMeJg/AAAAAAAAAAAAAAAAAAAAAKX_XM4jykHwx7d9-GYWyEV7iIxXb_79f9pD306ruIvM/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=XBHr1QTKZXJLGWJYVHkAVgCZ8CQ%3D)
+![](../media/aa7cb64067960921.gif)
+![](../media/be9e5a21d1ef114e.png)
+![](../media/1e3202b4591d4883.png)
 
 뭐... 그렇다. 설명할 것도 없겠지.
 
@@ -93,7 +93,7 @@ Show("/emote:Sad/나는 지금부터 랩을 한다. /emote:Normal//speed:0.02/\n
 Show("듣고는 있는 거냐! 내 말 아직 안 /close/ 끝났어!", character);
 ```
 
-![](https://blog.kakaocdn.net/dna/cj7V2q/btqDpftD694/AAAAAAAAAAAAAAAAAAAAAJ-imxDfMChBOZV-gINHNeJDGL-N7mozFIIKgrhGHAfi/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=WQB8J9vpgT4jDgapY7cozpdz4%2Bs%3D)
+![](../media/b76014e6792409fa.gif)
 
 ---
 
@@ -105,7 +105,7 @@ Show("듣고는 있는 거냐! 내 말 아직 안 /close/ 끝났어!", character
 Show("/emote:Sad/흠... /wait:0.5//emote:Normal/재미있군.", character);
 ```
 
-![](https://blog.kakaocdn.net/dna/5ztX5/btqDr960Kcx/AAAAAAAAAAAAAAAAAAAAAOnixX5-8EwfJZfGf1tSumiAedXUpajKFrFU97XtGHNL/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=TsCmOIkbB6Ug6yBE57j1fPJtEaQ%3D)
+![](../media/e2e5891ad5d88465.gif)
 
 이건 별거 없이, yield new waitforseconds로 제어했다.
 
@@ -117,7 +117,7 @@ Show("/emote:Sad/흠... /wait:0.5//emote:Normal/재미있군.", character);
 
 **- 문장 데이터를 불러올 수 있어야 한다.**
 
-![](https://blog.kakaocdn.net/dna/bFb21R/btqDqjvsVxn/AAAAAAAAAAAAAAAAAAAAAEkrJ-6A46zj6AT68Fom7z_T6hG5nr9E690RN8Wp90Gc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=gbb0VfG7v4NYx4MdwjqTk1boIQs%3D)
+![](../media/fcd953cb3357b47a.png)
 
 이런 구데기적인 짓을 하지 않아도 되도록, 스크립트를 한꺼번에 쓸 수 있게 할 계획이다.
 

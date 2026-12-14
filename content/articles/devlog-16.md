@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: Mell Chrismas(멜 크리스마스) 엔딩 공략본
 summary: 이 글에는 Mell Chrismas(멜 크리스마스)의 엔딩 공략이 포함되어 있습니다.원하지 않으시는 분은 요약글을 열지 말아주시기
   바랍니다.
@@ -14,9 +15,8 @@ properties:
 
 원하지 않으시는 분은 요약글을 열지 말아주시기 바랍니다.
 
-더보기
-
-접기
+<details markdown="1">
+<summary>엔딩 공략 보기 (스포일러)</summary>
 
 선택지에서 엔딩이 갈리게 됩니다.
 
@@ -64,4 +64,4 @@ properties:
 
 각 선택지의 조합에 따라 엔딩이 바뀝니다.
 
-접기
+</details>

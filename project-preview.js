@@ -73,6 +73,8 @@ for (const card of document.querySelectorAll('.project-work')) {
       surface.className = 'project-cover expanded-preview';
       surface.setAttribute('aria-hidden', 'true');
       for (const element of cover.querySelectorAll('img,h3')) surface.append(element.cloneNode(true));
+      const count = card.querySelector('.article-count');
+      if (count) surface.append(count.cloneNode(true));
       document.body.append(surface);
       positionPreview();
       window.addEventListener('scroll', positionPreview, true);

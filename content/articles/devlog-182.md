@@ -1,6 +1,6 @@
 ---
 title: 스크립트, 기획자들에게 어디까지 열어줘야 좋은가
-summary: 이번 회사에서는 좋은 기획자들을 만나서 호의호식(?)하고 있다.
+summary: 기획자용 JSON 스크립트의 디버깅이 어려웠던 이유와 Lua 도입을 결정한 배경을 짚었다.
 source: https://doublsb.tistory.com/182
 category: 개발 일지
 order: -96

@@ -15,7 +15,7 @@ properties:
 
 ### 1. 추가 검색 기능
 
-![](https://blog.kakaocdn.net/dna/cIscR5/btqQgzY1MGJ/AAAAAAAAAAAAAAAAAAAAANKK1gmLRI05MqjRMj91mx1QQE1XwMgs3xIZ5cdJ0wGX/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DQ3oeuiyuuD74OgCuexnsK0nhDc%3D)![](https://blog.kakaocdn.net/dna/bg0xca/btqQeeHPiAg/AAAAAAAAAAAAAAAAAAAAAKPX86HfezAP7yPjC0Qn14Y9y9EQr8Sczr1cR2DfJLHB/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Gff6aRWFE%2B9DT9jtHCVu70mlFLU%3D)![](https://blog.kakaocdn.net/dna/bBoiQZ/btqQfJ1R85n/AAAAAAAAAAAAAAAAAAAAAEp2ZL6kYIxsD5MSA58fc7P4qYkoGEHz1ZeXZTw5kb7M/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hLrete227IHfHUqwUjr2acAaRlk%3D)
+![](../media/0e553cdb4bd21ac6.png)![](../media/8d652cee6a18955e.png)![](../media/e40ec7b29f16b663.png)
 
 유저 추가 시, 최근에 파티했던 유저도 자동으로 검색하여 추가할 수 있다.
 
@@ -25,7 +25,7 @@ Toggle로 되어 있어 추가하고 싶지 않은 유저는 체크를 해제하
 
 ### 2. 설정 화면
 
-![](https://blog.kakaocdn.net/dna/X3Agi/btqQgzdE7fI/AAAAAAAAAAAAAAAAAAAAAMdnZS1ETM0MWN9UPnUIObRHkHsKiwf_aY-GC6GY0Ypp/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wzNm4V1caNnt99K32RNFhK%2FxJ9k%3D)
+![](../media/c29e19c6220eb1ea.png)
 
 기획대로 구현했다. 조합 초기화는 사라졌지만.
 
@@ -45,7 +45,7 @@ API 호출 증설 버튼을 눌러 횟수를 늘리긴 했는데, 서비스를 �
 
 ### 3. 유저 관리 화면 - 포지션 설정
 
-![](https://blog.kakaocdn.net/dna/GnqfN/btqP11iKiCs/AAAAAAAAAAAAAAAAAAAAAPf-eOhk_ffhWhyOZ9vcR7cRsWOF7pTTPe2LCIwTMqqz/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=j%2Bte1I6WNWfOdDLezYDJaXCCJUM%3D)
+![](../media/43dc4290981fa601.png)
 
 포지션은 토글 형식으로, 플레이 가능한 포지션을 체크하도록 되어 있다.
 
@@ -57,7 +57,7 @@ API 호출 증설 버튼을 눌러 횟수를 늘리긴 했는데, 서비스를 �
 
 ### 4. 사이퍼즈 깔깔 유머
 
-![](https://blog.kakaocdn.net/dna/uiTMJ/btqQfKsXBwJ/AAAAAAAAAAAAAAAAAAAAAAZSsv9tKL_oJ4rJeFz2At_HCnTYC0phyAo-We3VNcFc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=43W%2BqX6gBOfCQKYKhXwV4z4bjks%3D)![](https://blog.kakaocdn.net/dna/dsKfEs/btqP11QCYke/AAAAAAAAAAAAAAAAAAAAAIKOE9EEUmLTkwApadk1r_T27CPu71Edn_zL1RhHgIzL/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=i1qYucWGGJfb9JBQyQcsRthKfwg%3D)![](https://blog.kakaocdn.net/dna/6AJAx/btqP9sGzV63/AAAAAAAAAAAAAAAAAAAAALr-fcsIM3jESf0JR1WyvesybX63TsBrdUEhbgNiLKmq/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=PLM9jTCrQKBINuLM0NpQX9WRa5Y%3D)
+![](../media/3fef5548c53fc224.png)![](../media/2e225415f04e4f25.png)![](../media/9100d59d5ca0f60b.png)
 
 기획 당시만 하더라도 이 기능을 구현할 생각에 좀 설레고 있었는데, 20개를 찾거나 만들어서 넣다 보니까 현타가 왔다.
 

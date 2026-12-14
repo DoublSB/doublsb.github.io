@@ -17,23 +17,23 @@ properties:
 
 - 한꺼번에 많은 String 넘기기
 
-![](https://blog.kakaocdn.net/dna/biaDzs/btqDvZikTDQ/AAAAAAAAAAAAAAAAAAAAAAw5nVQ0U6tY4lXYLVHm-wRkNCM3ph2E_Ge2FGN__lQ8/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=vm42gEs94A6Xtoer8nwRriWYSuo%3D)
+![](../media/2ec9812a0fc124b6.png)
 
 List<string>으로 데이터를 넘길 수 있게 만들었다.
 
-![](https://blog.kakaocdn.net/dna/oNoGn/btqDwdADZx0/AAAAAAAAAAAAAAAAAAAAAGspIAXQE9b5R2PrpU8LhjFFNy_lcQZ6x04rcBjR3eUT/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=B528Wj8ILumL5vvgwuqeejtDh8E%3D)
+![](../media/dc193ed14c05ccfd.png)
 
 그리고 그러다보니 오류가 발생했는데, 별 건 아니고 Hide 단계에서 StopAllCoroutine을 돌렸기 때문에,
 
 List<string>이 반복문을 돌리지 못하고 죽어버리는 것이었다.
 
-![](https://blog.kakaocdn.net/dna/rcVPn/btqDtzro83D/AAAAAAAAAAAAAAAAAAAAACaytkZP7OyIHUHik-xPN2hVFVAQTv8b8F4FhLDeYxZS/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=qCB5v7IkkRgP7zzsKijYsa0LhKk%3D)
+![](../media/7ea4dfef4d7d818e.png)
 
 메인으로 돌리는 Texting 코루틴만 Coroutine 자료형에 집어넣고 Stop하여 해결.
 
 ...리팩토링 좀 해야겠다 진짜로.
 
-![](https://blog.kakaocdn.net/dna/bO8U1O/btqDvy6mcIk/AAAAAAAAAAAAAAAAAAAAAAPXNa9pVGUEqvHd8oJ2xKxjeTJINWUvB-gZAvxwmhUu/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=9iQb1024XQwMyMhtXEoxfSVg1Dg%3D)
+![](../media/f4de36497492c9d3.png)
 
 아무튼, 이렇게 전달할 수 있게 되었다.
 
@@ -55,7 +55,7 @@ List<string>이 반복문을 돌리지 못하고 죽어버리는 것이었다.
 
 이왕이면 함수의 매개변수 요인을 몇 개 이상 두지 말고, 클래스로 생성하여 전달해주는 편이 훨씬 나아보인다.
 
-![](https://blog.kakaocdn.net/dna/TefzX/btqDvzjTCsp/AAAAAAAAAAAAAAAAAAAAANqNyQ3Ix5P0mvAW5zAh8rSv5sxfNwwAXYrNPh22s0d0/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=VfCo8DSeG6J%2FKtDTSAv8pa1qs%2F0%3D)
+![](../media/36b73a99e5e151b9.png)
 
 완전 지저분함.
 
@@ -67,7 +67,7 @@ List<string>이 반복문을 돌리지 못하고 죽어버리는 것이었다.
 
 - 버그
 
-![](https://blog.kakaocdn.net/dna/DSkaU/btqDvYcDtL8/AAAAAAAAAAAAAAAAAAAAAJuS9f75ER9Stq2LS2Z8On6Ez38bxcmekk9Vk_00318o/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=2w0WxEjkZbwR9F5gE4oH8PDtfP0%3D)
+![](../media/6a692f8693daf27c.gif)
 
 예... size랑 color랑 동시에 적용하면 오류가 난다. 저번에 해결했을 것 같았지만 역시 마음이 찜찜했던 이유가 남아 있었다. 그럼 그렇지. 스택으로 뽑아낸다고 하더라도, 이중으로 size 안에 size와 color를 적용하면 망할 게 뻔하다.
 

@@ -21,7 +21,7 @@ color 태그를 닫을 때 size 태그도 동시에 닫는 것이다. 별건 아
 
 #1 버그 해결 방법
 
-![](https://blog.kakaocdn.net/dna/dKOoon/btqDxubzda1/AAAAAAAAAAAAAAAAAAAAAMBoR0mYszoOKP-_7ZeKGn5vQfAYJAsv9OgmsvwSm3jE/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=PMMQO5nz27HViCv0AgiZ8WV9eo4%3D)
+![](../media/7a45cda8f421b873.gif)
 
 ```
 dialogTexts.Add("/size:up/안녕. /size:down/내 이름은 /color:red/리/color:white/이다.");
@@ -39,7 +39,7 @@ color 태그나, size 태그의 호출이 있을 때 해당 내용을 한꺼번�
 
 이렇게...!
 
-![](https://blog.kakaocdn.net/dna/cO9nbY/btqDxJ0CVhu/AAAAAAAAAAAAAAAAAAAAAGxBVKU_kDRwGvRRhKUs7jSb7AAGMu3DaNqNDzAYssFR/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=AWJW2kZlinOYwgVwITJua9Lm%2F9g%3D)
+![](../media/402ee339b9ecb259.png)
 
 ---
 
@@ -49,11 +49,11 @@ color 태그나, size 태그의 호출이 있을 때 해당 내용을 한꺼번�
 
 좋은 방법은 당연하게도, text 출력 시작 이전에 태그 내용을 추가하는 것이다.
 
-![](https://blog.kakaocdn.net/dna/cNKgpr/btqDvzkPXTL/AAAAAAAAAAAAAAAAAAAAADw3kzYDsCk7VXaNOC2KxLh0IuI1vb_z8WexKzOx3qpQ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=vcLLisNluiM08wUyCAbiZbc74zE%3D)
+![](../media/746a65abd08bdb87.png)
 
 이 방법으로 일단 쓸데없이 길었던 \_sizing과 \_coloring 함수를 수정했다.
 
-![](https://blog.kakaocdn.net/dna/caj1PA/btqDwFkkyaK/AAAAAAAAAAAAAAAAAAAAAN-xBuyFeJ86J0Irg2XN1ydDjjuzMImSYNnLgFgduPby/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=o%2F2LT6t9tgUBsMcz3DiKIE9TIWs%3D)
+![](../media/ce826cf8803bd2e1.png)
 
 ...대신 얘네가 추가되었지만.
 

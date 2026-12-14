@@ -17,12 +17,7 @@ properties:
 
 ---
 
-## 목차
-
-1. 이 게임에서 하고 싶었던 것들  
-2. 단순 데이터의 나열  
-3. 자세한 분석  
-4. 주관적 분석
+[TOC]
 
 ---
 
@@ -45,109 +40,107 @@ Please One More Block은 '타인과 영향을 주고받는 게임'으로 기획�
 
 #### 총 통계
 
-![](https://blog.kakaocdn.net/dna/XzJBv/dJMcafrBvsF/AAAAAAAAAAAAAAAAAAAAAIn5DmoGeuKfQqQCszskQfoTu1SwAkFJEQIv_uGUFHEr/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=HZ1SjFMXZL8MB4x6fU60RP2mlo4%3D)![](https://blog.kakaocdn.net/dna/dq9K2G/dJMcahiExzw/AAAAAAAAAAAAAAAAAAAAACBQyTR6aIX1lpXeUA3JGEk7X4hPDi282o1nMaUXOUth/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Y1wqMXyRGyPbtkqXnD7gGb61Pbs%3D)
+![](../media/fc16b254494a692c.png)![](../media/4732612a447ce4c9.png)
 
 #### 블록 별 좋아요 / 싫어요 개수 순위
 
-![](https://blog.kakaocdn.net/dna/bnvw1U/dJMcajtXa66/AAAAAAAAAAAAAAAAAAAAAMfxgj2XFAWRCI1oFnz1A_4aiyxrNzv8pu9OxzxztlRr/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=wjJFzPqLxazVe6mejPI1pRcDMnc%3D)![](https://blog.kakaocdn.net/dna/9aO2c/dJMcafSF55K/AAAAAAAAAAAAAAAAAAAAAKQpZ8qW6dxLebW0GzEO_juBV0safABkVWD3X-JDcgLa/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=iHxmF%2FIvkH7LhQk1i%2BrDil5Cw5Y%3D)
-
-#### 
+![](../media/2bf87b29923f2caf.png)![](../media/03efd5399de7d100.png)
 
 #### 블록 별 제작 개수 / 호출 수 순위
 
-![](https://blog.kakaocdn.net/dna/clS4UG/dJMcagjJZ2g/AAAAAAAAAAAAAAAAAAAAAKmnTTJUmywhfdfeRnJTx8y3cpVLudi2e2hL6f8sVZq6/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=CWH1zs5lFOZIhReHJOh7kEjBMvE%3D)![](https://blog.kakaocdn.net/dna/cdWf3v/dJMcahiExEB/AAAAAAAAAAAAAAAAAAAAADoNcNnB5_fNjHret1740sM_tNuZsX04hn_0kZhFJuqo/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=pspRQE9ykbgh%2Fy%2F4LBa0Qib9neU%3D)
+![](../media/ade590988f41d90e.png)![](../media/dea18be7a5400c41.png)
 
 #### 블록 별 반응 수 / 반응 비율 순위
 
-![](https://blog.kakaocdn.net/dna/WRFlY/dJMcacazDgu/AAAAAAAAAAAAAAAAAAAAAFk1adkNDZ4NSLQCOvgNaRc_GeG-hqxiR6kID1iObZSY/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hkHCPiL3zhbQHN5i2m7AMQ6W80E%3D)![](https://blog.kakaocdn.net/dna/c38L00/dJMcahCWPVs/AAAAAAAAAAAAAAAAAAAAAJOvIYYtP2tWp1Sgb-iEyG26Xc2BncIPFPT5NR_eqiNU/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=vtGQFjV9fuHJAaQWAVdXOlPMKwI%3D)
+![](../media/03960820cc96bec8.png)![](../media/fa2118de36c6d167.png)
 
 #### 좋아요 1위 ~ 10위까지의 블록들
 
-![](https://blog.kakaocdn.net/dna/cGztm4/dJMcafrBvzE/AAAAAAAAAAAAAAAAAAAAACacafLrfvfhGInvxwjhwqQANIVZg0XHvTG2xbModCDO/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=3mVR5gsHFz%2FXWCw8E0CfCYHuPoc%3D)![](https://blog.kakaocdn.net/dna/2g4gq/dJMcaiu3rUY/AAAAAAAAAAAAAAAAAAAAACbBe9I3tv6Bw2tZP1p2rqe65KW8zKWE37PeqSCf_34d/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=U91odXBtwzX9vMDASLW7t6sAEqY%3D)
+![](../media/c7b6b243f1d6322f.jpg)![](../media/aa0f87b85bb86d28.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/cVk6LW/dJMcaaw38Oa/AAAAAAAAAAAAAAAAAAAAAITuQWGxf4e4smdz80GTHXPj9gBXFhA_JA_bdsUdCPc2/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=FLkHSKqCm9P%2FASvp1KuUEqpWLa0%3D)![](https://blog.kakaocdn.net/dna/bmIMHo/dJMcagjJZ32/AAAAAAAAAAAAAAAAAAAAAMrrE0G_2JeTbQ3rCbbYTHrJwa6NsTc53PgEXEB_eAux/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hQfE4pKVLEhCZOpJuhS1gozEUpw%3D)
+![](../media/b20fccb1b01b1b61.jpg)![](../media/e465958b7a060651.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/n1WiT/dJMcai9EE77/AAAAAAAAAAAAAAAAAAAAACay8FCynQ30kMKoCqHuYIIvhZ50-nYrlSuNW2XuAOxM/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=OsbJfr7PVmMOGYax2n0WwApm6Es%3D)![](https://blog.kakaocdn.net/dna/F7mi6/dJMcadHhAw4/AAAAAAAAAAAAAAAAAAAAAOou67WBO8b_U4F9L1VHlCS-T3b8TqThDWRdWKqw78OA/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=YHuw%2BqZ7x%2FmpPQSZ44%2BP0BvG%2BfY%3D)
+![](../media/ee64d208a74f8a1b.jpg)![](../media/f7b06de9b71d7005.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/tHHjW/dJMcabvYlPk/AAAAAAAAAAAAAAAAAAAAACnC1Q4BTEs6hBeT2sfMjqw0yVSpLvkq1qJLIm_Y4twW/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=pgn0r7k6C3Df5Arj6bwSkdwm4Y8%3D)![](https://blog.kakaocdn.net/dna/baGZbK/dJMcabvYlPm/AAAAAAAAAAAAAAAAAAAAADqmxm86OufgWMLQBD6JgeDrgVeYMG40zSSkEb6AE9bX/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=kbFnK5EzMK9SJ2EHpCymfsxzN2w%3D)
+![](../media/cfbef86c1786a5e6.jpg)![](../media/329254a0761341f7.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/bITt5R/dJMcadAvbK6/AAAAAAAAAAAAAAAAAAAAAI2jRsVHjoKvdMJVnvq8Og02aLGReKDsec_kFGE3uTFb/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=YbyxdSQlHb%2Fk9WGsSJOpvQfn6ak%3D)![](https://blog.kakaocdn.net/dna/SteUW/dJMcafZrde7/AAAAAAAAAAAAAAAAAAAAAHiHzqc0IrGUVTCxxxsASV2BEvTjZ9U_Geb1a-n8tsIi/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=UQyjeFD2X9FQvoDw1LUgR4DAr3E%3D)
+![](../media/d3740e3f43e2e237.jpg)![](../media/84cb7de1664f4ee9.jpg)
 
 #### 싫어요 1위 ~ 10위까지의 블록들
 
-![](https://blog.kakaocdn.net/dna/cAfgFX/dJMcaaX8thH/AAAAAAAAAAAAAAAAAAAAAPpiRrCFOuXbtlR3aTo40HS4nN0bZdeNma57n_GQBoo8/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=tpLr4vlNn6AY74ezsj5T4jCxnNg%3D)![](https://blog.kakaocdn.net/dna/t2Cvs/dJMcagjJZ36/AAAAAAAAAAAAAAAAAAAAAD_kO7VBV3k0yehpLnKjhSDGrg0secoiPgA1NultJQ-u/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=%2FD81jpLD81VnBLL4FTjkchFQ3a0%3D)
+![](../media/ec4f3c5f32b58500.jpg)![](../media/3a71dfa25d88beee.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/dJPcMw/dJMcaiojSh0/AAAAAAAAAAAAAAAAAAAAAFvyQUc2Xd8PFluMxgt7kjGY8mDoa6ofiE9Bfl3L6Qlf/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=zfm%2BRk8DgOFuSTeZp9VGdWl51xI%3D)![](https://blog.kakaocdn.net/dna/dx12lh/dJMcah31oWH/AAAAAAAAAAAAAAAAAAAAAITgyPMF39lASfh5Xj_Nr0aG2wpRicyIideJefr2R8Se/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=sZf%2B1pH6SmYl33ul01af%2Bd5gt2A%3D)
+![](../media/2256bd6e47b41646.jpg)![](../media/c42639950ef490b2.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/xuxr3/dJMcahbSJRf/AAAAAAAAAAAAAAAAAAAAAPkoBWqNKui-xuj-w5GaKlnC1GGWj25xUZacXZSx2j96/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=nzSkbwQn4tkgpQI%2ByDIRJLpJPQQ%3D)![](https://blog.kakaocdn.net/dna/bit3V2/dJMcafLUfOG/AAAAAAAAAAAAAAAAAAAAADz-DqPHtiLOUfVRQ5EJkOzvGBrj9OEiJO3w9jDmwVSj/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=RXs7QODdinf2mgX7GFB4b7kNIDA%3D)
+![](../media/8e610d1742591c0a.jpg)![](../media/e4c1007e5010d3e5.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/W5cxr/dJMcaf6cYQ0/AAAAAAAAAAAAAAAAAAAAAM0evucfomSw103_kQuh0W5EXndIux7lp7xxDRxkuJMG/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=GYV4EBLgMDNmZbOtxfnVImGqSSE%3D)![](https://blog.kakaocdn.net/dna/cgtExd/dJMcajtXbb7/AAAAAAAAAAAAAAAAAAAAAICRKQGzN9r5TyAlwXj8QwBW9GSI-Ndn4IqQdh69zRmF/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=9Psq4RoMbx0xjylWZTva96G%2FKIE%3D)
+![](../media/224b3df4da1b8066.jpg)![](../media/ad443be291011929.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/bxPqdv/dJMcagxg6iB/AAAAAAAAAAAAAAAAAAAAAF65KpwcN9ZRGnP4WV3XtOCTalmlqS7dLzxwJn3leETP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=sOjO3TpZh%2BYNVArBSvqyoU3%2FdS0%3D)![](https://blog.kakaocdn.net/dna/tHWIW/dJMcaacK8J6/AAAAAAAAAAAAAAAAAAAAAAG1C8aTxVdaQ-DSoMV9Qa9o6CPFxuTHPj-GrneOGydm/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=bcW2AiIfcTL8ZZdrf3qUeSNw6SU%3D)
+![](../media/35af41b6b23808ce.jpg)![](../media/48df34a2bbe1b286.jpg)
 
 #### 개인적으로 재밌었던 블록들
 
-![](https://blog.kakaocdn.net/dna/bHlMpj/dJMcaiBOCDn/AAAAAAAAAAAAAAAAAAAAAJjqQ4rjm3Wxvhpf1Xt8fXrURg0-iEdSsbMGxqXh_-MA/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=kch9f9yXNPCGGtHYCz1mbTJrvjw%3D)![](https://blog.kakaocdn.net/dna/deP76t/dJMcadHhAyR/AAAAAAAAAAAAAAAAAAAAAFCZAq8oxwPbj7FncU0_iXM0wErOGPlKnm3F7xG0l4fR/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=cKjnpMl24msC%2B6K76RSreuODBMA%3D)
+![](../media/ec1e3978df964141.jpg)![](../media/6f7c1023b080608e.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/cKXvXl/dJMcadHhAyT/AAAAAAAAAAAAAAAAAAAAAG3TwcowialQbp_aZQxoDjUG01eiR473Kj8GL_eWGqz9/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=K%2BEP5pjTPjx2M6FVF95XsdYkWQ0%3D)![](https://blog.kakaocdn.net/dna/dC0yXk/dJMcagD3ZcK/AAAAAAAAAAAAAAAAAAAAAAW0j4p_2fDsqLxgj9PHNmhcKyae7IpyWOPxSG_0gvQp/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mdIY8mbS8WZgHUOp8aTr3JE%2F%2BKY%3D)
+![](../media/b7df11731ac50cd9.jpg)![](../media/ee76126ad3fbd666.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/bTf5pO/dJMcadtKfkg/AAAAAAAAAAAAAAAAAAAAAJwmxiT64WL6WSOwOrrl1EB1-IOKqABxmg33IkJrE_uW/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=dO41F%2FuPrE0nJpJGin9CNaDLrzY%3D)![](https://blog.kakaocdn.net/dna/ls0Ec/dJMcahwbIfO/AAAAAAAAAAAAAAAAAAAAAO53eFhoirkVv93kiHmBY6MvjJz4qccnLhs37_EHAsRj/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=kz8aY1iUrOCKQYiNMRySV3WJ638%3D)
+![](../media/b8dc62fa4974cf4b.jpg)![](../media/548553ab58ac7f4f.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/DXMLJ/dJMcahwbIgx/AAAAAAAAAAAAAAAAAAAAADlwkVnlrfQ8aILOiGsD4dWDb7LLqdxq97bjalqAKaKk/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=JxPDsoXloUbIvwRXJ%2FVIRGYdkRk%3D)![](https://blog.kakaocdn.net/dna/wbKXU/dJMcahwbIgO/AAAAAAAAAAAAAAAAAAAAAJvXHOXrqA-tid4nqmN39UbrrWIZYrOgXWjMUqqOce_-/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=uuDuRaoc7FPMJYZP4BF8H8D%2FhVo%3D)
+![](../media/bc2d0d9b0a2172c2.jpg)![](../media/8b76550c12eaeef2.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/PRl2O/dJMcaiIACSE/AAAAAAAAAAAAAAAAAAAAANnj1DcrJywHaL8_Rpyj0nsxihietrE9yJ9yaTVxa46e/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Z27UnrM0LrFlVK%2BRyn8N5k8mOF8%3D)![](https://blog.kakaocdn.net/dna/12Sm5/dJMcafE8PCv/AAAAAAAAAAAAAAAAAAAAAHbfQP2mF2TbATSPwp4DuNHe3_mKnfFXZydnQuGHYvq6/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=MXUg0DykxvQGpAIt2f51FU7xFpQ%3D)
+![](../media/32035fc6e2d4bb9e.jpg)![](../media/30861cfade6ba17c.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/cnTQkA/dJMcaiaNf1w/AAAAAAAAAAAAAAAAAAAAAGemqAt9P24_KyCPqLkj2EY0AnUgMgqBPGszmHo3Tuwf/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=HyAcbKp%2BTCxTw7jU2TpF9DLDz9I%3D)![](https://blog.kakaocdn.net/dna/sOROO/dJMcac2FPcO/AAAAAAAAAAAAAAAAAAAAAB9BQeQnqtRxC5H5SRDAcpEDghMvKCM0MuPJLrcE0d4N/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=xBnh6Ij54ojgAXGeudIPV1pjWaw%3D)
+![](../media/bf6c38ee5507c64a.jpg)![](../media/e3c6776a367b47e5.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/O9aCm/dJMcad1zxaI/AAAAAAAAAAAAAAAAAAAAAK9AchRAiY_8j1zEKvhDLAAb4cTWUYFf63pGl3FVKMBz/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=lQjPdIluEsMNTnrhr6TRHBUXcO4%3D)![](https://blog.kakaocdn.net/dna/Yfatd/dJMcai9EFdd/AAAAAAAAAAAAAAAAAAAAANRdK9SRg5g4DNn17NgiCgGtghUisvxfeIg-IPNtSLyP/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=2JUA9uyzi2jCWvxnH6%2F4tdWiNzM%3D)
+![](../media/2ee3bed94feb965c.jpg)![](../media/bf989569a1841e3f.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/ciTZel/dJMcaa4TAsl/AAAAAAAAAAAAAAAAAAAAAC6jAsZ-_mJZT9_6RjJdu2PdT7L7LX8ehUzEz-1LCMus/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=xrMjnHf7wExb7OXKPuND5KLeuHo%3D)![](https://blog.kakaocdn.net/dna/c6kx4c/dJMcahwbIiP/AAAAAAAAAAAAAAAAAAAAAJ8CEe0J97PM0snYevLjhQs7MP4gkvIDzOII2m52yrhY/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mVQ7r%2BPvNXA1tYuVXJqMILS70zU%3D)
+![](../media/e2bdaf8e37735cec.jpg)![](../media/037703df0191a81a.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/0d0OI/dJMcabvYlUs/AAAAAAAAAAAAAAAAAAAAAKADOU5s34xAfKGqsRjZxcbPv0MiVRpb4RNf753bzqC-/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=pgidQ35HmzECc6NsaB5SkapUt4Q%3D)![](https://blog.kakaocdn.net/dna/RGJ1b/dJMcaihzaAx/AAAAAAAAAAAAAAAAAAAAAHM7xvsOK4pftfLvnqu60zp53vNqBfyDPHIPc-AwVjk6/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=7kL7hNiH2o100ztCIMGso9Q85mc%3D)
+![](../media/a2b7770af47101b8.jpg)![](../media/afc653bd3c628605.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/bgXmIF/dJMcajgpZdL/AAAAAAAAAAAAAAAAAAAAAOaKTdPDl14k49O9_mr6yOqYqYK2LXH0Q1PpFQKvnJ5D/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=g7Vy7PCBIf90vhFHMwQu69JwNR4%3D)![](https://blog.kakaocdn.net/dna/FJjcz/dJMcaajwGgt/AAAAAAAAAAAAAAAAAAAAAMddwBjd8uuDzu9DsTGYoD0jSJtjxNwIVUGOoAB4R_LS/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ZEA7tabL%2Bg%2BVDvB3yKH7967kQHQ%3D)
+![](../media/58315a7419873a32.jpg)![](../media/fc69f805c7b84f00.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/o2FBh/dJMcahXgTYh/AAAAAAAAAAAAAAAAAAAAAOIxfwwwNKeyV0vvRNmYDpMNW14D0Fa9u48xqn5qgea6/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=C3%2BHXfv9%2BAYDqjkssllL40RelKc%3D)![](https://blog.kakaocdn.net/dna/Brs3y/dJMcahXgTYA/AAAAAAAAAAAAAAAAAAAAAA2BE4gfbArDbvpVmNDMRplwz6hW_cIycOqSIpooyJpr/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=9hwghrLhE2%2Bc4aAkziN0DxVL8uw%3D)
+![](../media/154b13f79c53fad0.jpg)![](../media/f533c1ee9a8a1b39.jpg)
 
 
 
-![](https://blog.kakaocdn.net/dna/pas77/dJMcahQulKA/AAAAAAAAAAAAAAAAAAAAAAokXXCI_ygaPOygQdoTHhIBw2pMYKJwWG1Wf45CqXNB/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=KHviS65%2F2TqcpIxFZPyXQtJBGPw%3D)![](https://blog.kakaocdn.net/dna/rGjG9/dJMcad1zxco/AAAAAAAAAAAAAAAAAAAAAPq1v4KmmI1PkqnfoxQ5LOVd3SCvD8HZ6qtNagIeJXGD/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=dvvt65otgFFfYavTohl4SgmM5zk%3D)
+![](../media/cdd876b038a33c7f.jpg)![](../media/af10bf71b0d8ea2c.jpg)
 
 ---
 
@@ -155,14 +148,20 @@ Please One More Block은 '타인과 영향을 주고받는 게임'으로 기획�
 
 위의 데이터들을 정리하면, 2025 Out of Index 참여자에게서 아래의 경향성을 얻어낼 수 있다.
 
-- 블록들의 개수 대비 좋아요 비율은 17.5%이다.
-- 블록들의 개수 대비 싫어요 비율은 10%이다.
-- 사람들은 평균 6.5개의 블록을 만들었다.
-- 사람들은 평균 14.6번의 도움 요청을 했다.
+| 플레이어 행동 | 1인당 평균 |
+| --- | ---: |
+| 블록 제작 | 6.5개 |
+| 도움 요청 | 14.6회 |
+| 좋아요·싫어요 누르기 | 약 1.7회 |
+
+| 평가 기준 | 좋아요 비율 | 싫어요 비율 |
+| --- | ---: | ---: |
+| 전체 블록 수 대비 | 17.5% | 10% |
+| 유의미한 코멘트 수 대비 | 19% | 12% |
+
 - 게임 중 마주칠 수 있는 사악한 블록의 비율은 15%이다.
-- 사람들은 좋아요/싫어요를 평균 1.7번 정도 눌렀다.
 - 35%정도의 사람들만이 유의미한 코멘트를 작성한다. (빈 코멘트/미리 정해진 코멘트/3글자 이내가 아닌 것들)
-- 유의미한 코멘트의 개수 대비 좋아요 비율은 19%, 싫어요 비율은 12%로, 일반 블록들보다 2%정도 높다.
+- 유의미한 코멘트의 개수 대비 좋아요와 싫어요 비율은 일반 블록들보다 약 2%p 높다.
 - 사람들은 좋아요를 대부분 자신을 직접적으로 도와주는 치트급 블록에 준다.
 - 사람들은 싫어요를 대부분 자신을 직접적으로 공격하는 블록에 준다.
 - 사악한 블록들에게도 좋아요가 10개나 된다.

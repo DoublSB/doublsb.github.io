@@ -17,11 +17,11 @@ properties:
 
 우선 짚고 넘어가자. 이 게임은 아트에 AI를 사용한 게임이다.
 
-![](https://blog.kakaocdn.net/dna/de3DUb/btsJ1FRa5cH/AAAAAAAAAAAAAAAAAAAAAACddsJUsAdQoLn8rg6lHZmRrztndavMLjJoTQRLYkPl/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=l57uONxjYglCN0i%2F04SerQ1SiDo%3D)![](https://blog.kakaocdn.net/dna/JPVbe/btsJ0cCBg9X/AAAAAAAAAAAAAAAAAAAAANpchEsbLwIKdBdI4t96y7vG6f2FfhnHGm20hlkJXo_J/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=qlydOHMjHwcU%2BUvu3mCgHpmO7Oo%3D)
+![](../media/f32a82c86ceb7ddd.png)![](../media/de07dc88b6f94a8e.png)
 
 3D인데 어떻게 AI를 썼다는거임? 하는 사람들이 종종 있다. 화면에서 AI가 만든 부분들만 표시해보면 다음과 같다.
 
-![](https://blog.kakaocdn.net/dna/PDg7x/btsJZ9eRMyP/AAAAAAAAAAAAAAAAAAAAAHw9_pPRLS0FHOkv3KKnWAZqovUqvNqFhIKNd2l-2Ztu/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=41zqcaEyioXMn7LuBz3L6uNW05E%3D)
+![](../media/338d28bea72e8dfa.png)
 
 1. 맵 배경 이미지
 
@@ -45,7 +45,7 @@ properties:
 
 캐릭터 토큰을 3D화하는 과정은 다음과 같다.
 
-![](https://blog.kakaocdn.net/dna/bTgYmW/btsJ1MJlaSn/AAAAAAAAAAAAAAAAAAAAAJR6wew7GeiSh2y8Li60cjpQgL6Xcr6HTR05ZAdnri3I/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=aRZ1%2B9wCioX%2FrlrppiiFxuI%2Fw5I%3D)![](https://blog.kakaocdn.net/dna/wmn1e/btsJ117whhi/AAAAAAAAAAAAAAAAAAAAAI7hDt_i2HvBRrXNjpPTNQflVbPZYdtQkYCAmcJvWjvY/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DoJ5A4jDGH9UQPNOb2KwDyFo4to%3D)
+![](../media/296bd617cb06a195.png)![](../media/9d033bac4c8ca9dc.png)
 
 두번째가 Midjourney, 세번째가 리터칭
 
@@ -53,11 +53,11 @@ properties:
 
 그리고 원본 일러스트와 비슷한 분위기가 될 때까지 리터칭해서 맨 오른쪽처럼 만든다.
 
-![](https://blog.kakaocdn.net/dna/Qt28i/btsJ1P69ZOc/AAAAAAAAAAAAAAAAAAAAAAYFEy8oGso-aOevVWs3w-TfL1Mu3N6o1Yock6lu-YZb/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=sGtHrKUFyNq%2FwID9hzIQewZ4BNs%3D)![](https://blog.kakaocdn.net/dna/bE72VJ/btsJ1FcCNeP/AAAAAAAAAAAAAAAAAAAAAAW1lYowDnuavclvMFoSCrm05VLBqXsTrzSl0WrCAO-C/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=pHvSyntTe9XQ%2FYqc4PJoMnr%2BShY%3D)
+![](../media/3dd17e2b9c17ee55.gif)![](../media/4bb801a93c647535.png)
 
 그리고 이 이미지를 블렌더로 불러와서 버텍스로 선을 딴다. 그리고 입체화시킨 뒤에 UV를 만듬. 이 UV 이미지를 Export해서 포토샵으로 불러온다.
 
-![](https://blog.kakaocdn.net/dna/uCcO4/btsJ2bWmMsm/AAAAAAAAAAAAAAAAAAAAAIlHdI0Rn6ADXjBNCjDCP24krL9OUV9XlYxMmDUQEq58/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=sUBgBejjf496Jajn44CpB%2Byf6OY%3D)![](https://blog.kakaocdn.net/dna/bAO85N/btsJZLyPESn/AAAAAAAAAAAAAAAAAAAAAItutWgAENBjhJddpq7Q1MYs3MioC0NS-HE4yIz4qYxi/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=U5yNF%2Ffk8GzE1Vmqsh5CgV9b8Cg%3D)
+![](../media/a1703cdab3fc96a4.gif)![](../media/bfbe019628e3224b.png)
 
 그리고 UV 이미지에 리터칭한 이미지를 얹고, 유니티에서 머티리얼화하면 완성... 개노가다 작업이다.
 
@@ -73,7 +73,7 @@ properties:
 
 보드판, 타일 등은 직접 모델링했다. 다만 동그라미 친 것들은 당연하게도 무료 3D 모델링 사이트에서 가져온 것임.
 
-![](https://blog.kakaocdn.net/dna/qopR8/btsJ19RNS4Q/AAAAAAAAAAAAAAAAAAAAAPctATC6gh-ibF2fyLhBPfrfT5uS-OHZq9VVPUkHbckw/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=SCFSFRKLBhrqxTrBCP59du2ZMEU%3D)
+![](../media/34a4abbcb016d3d6.png)
 
 동그라미는 가져온 리소스
 
@@ -85,7 +85,7 @@ properties:
 
 아래의 것 정도가 내 최대치가 아니었나 싶다.
 
-![](https://blog.kakaocdn.net/dna/cFEati/btsJZ8f2zzO/AAAAAAAAAAAAAAAAAAAAAMMD6Ygr6Wogx5JZ5gfThFM5LkyO8-D6Pd7SkrupaDBd/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=hw9IzztGBOIBqtUD%2BD1iEC1whTo%3D)![](https://blog.kakaocdn.net/dna/bQ4DLI/btsJ053X02i/AAAAAAAAAAAAAAAAAAAAAM-7BkLY-UAL6T4UBPSMunUiTMNKngNXp1R95-ZQzMy8/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=e3XCufhGBmCL9YPj3%2FyebTQPuW8%3D)
+![](../media/7ffd82458e1bf03c.gif)![](../media/047eff8ae2e96fac.gif)
 
 다만 아직 어떻게 될지는 모르지만 우리 일러스트레이터가 이펙터로 진화하고 있다.
 

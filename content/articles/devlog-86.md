@@ -15,7 +15,7 @@ properties:
 
 ### [해당 커밋 보러가기](https://github.com/DoublSB/UnityDialogAsset/commit/eb891cb1cdc0d04bebff387c03142d8d51e62464)
 
-![](https://blog.kakaocdn.net/dna/cpePm9/btqDnwaEwD6/AAAAAAAAAAAAAAAAAAAAAOweo4WDcQX-_-LAQUeubxCKJM_mlRpjEPxI9HySayxF/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=cVXUhyIlC9NGSf43W0D7bJ13eWU%3D)
+![](../media/ac948798b6ecc3f4.gif)
 
 ```
 Show("이것은 /size:17/대화창이다. /emote:Sad/하지만  /color:red/'언젠가는' /color:white/ 완성되겠지. /emote:Happy/^O^", character);
@@ -29,11 +29,11 @@ Show("이것은 /size:17/대화창이다. /emote:Sad/하지만  /color:red/'언�
 
 그리고 닫는 태그는 어떻게 처리했느냐? 출력하는 텍스트와 마지막에 붙여질 텍스트를 구분하였다.
 
-![](https://blog.kakaocdn.net/dna/bCRa2I/btqDmWtQU1P/AAAAAAAAAAAAAAAAAAAAALYMVBDdo8Jflcd0IdfZhFsR0GpkJLRFg1DC934-Fzw0/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Lb75SXJ2ceq3GtAbWA4W3WZ%2BbPQ%3D)
+![](../media/8338af8bbc944555.png)
 
 이렇게 하면, isColoring과 isSizing을 키는것만으로 color와 size 닫는 태그의 처리를 해줄 수 있다. 아래와 같은 방식으로 말이다.
 
-![](https://blog.kakaocdn.net/dna/bLLJVx/btqDmWgmVpW/AAAAAAAAAAAAAAAAAAAAAPgAB17BnU1th_5OrFdJFp7hm-ypwDZtsiKFk-iQTf1k/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=V1r9H7YUvcDSh0oMMtiM47xZXdU%3D)![](https://blog.kakaocdn.net/dna/bdynBD/btqDrkl6i6x/AAAAAAAAAAAAAAAAAAAAAHwaCE79XcxMnncAh6CQtCXtTgIVrHs0M57oSjZaUqaL/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=zqKEMzh4c%2FNSk3yUmyu%2Fjlxyizw%3D)
+![](../media/159ebea2e34e6a4e.png)![](../media/dd9db8cef7c1874a.png)
 
 \_coloring과 \_sizing의 내용은 사실상 같아서 리팩토링은 해야겠지만. 아무튼 아이디어는 간단하다.
 
@@ -43,7 +43,7 @@ Show("이것은 /size:17/대화창이다. /emote:Sad/하지만  /color:red/'언�
 
 자, 이렇게 간단하게 해결하였다. 스스로에게 박수를 쳐 주도록 한다!
 
-![](https://blog.kakaocdn.net/dna/MjgBk/btqDrkGoxzk/AAAAAAAAAAAAAAAAAAAAAOVUpSeQ6Xy5UBscN41imAY5nhzJsLgWU3V-TFy6Conc/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=7A6dF%2B3RKxEqbFZ3j4uvvRNak6Y%3D)
+![](../media/6a692f8693daf27c.gif)
 
 ...그러면 그렇지.
 
@@ -81,7 +81,7 @@ Show("/color:red//size:20/^O^", character);
 
 #3 해결
 
-![](https://blog.kakaocdn.net/dna/0HYK0/btqDmnyyqIx/AAAAAAAAAAAAAAAAAAAAAASJJ5urVzqCpPq6V7997sfO_ezWHIsyaSZuxQqQ408v/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DD6o2T9tAYvxdugCs7zOzPEhgn0%3D)
+![](../media/80a60d8601601299.png)
 
 사악했던 isColoring과 isSizing을 없애 버리고, CloseCommands라는 리스트를 만들었다. 이는 스택으로 사용될 것이다.
 
@@ -89,14 +89,14 @@ coloring과 sizing 메서드를 처리 할 때마다, CloseCommands에 Enum의 �
 
 BackText는 다음과 같은 형태가 된다.
 
-![](https://blog.kakaocdn.net/dna/bbTSAn/btqDqi9UuV7/AAAAAAAAAAAAAAAAAAAAAAyiziZe8cZZGS5I9t0WGKOayAVDqXSYtXCVbqFx2Qe4/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=DR2AIk%2FOwVqHB4iuPlIj%2BqMa5%2F4%3D)
+![](../media/5ddc414e55abcb80.png)
 
 매 WaitTime마다 BackText를 새 string으로 받아오는 것은 미미하더라도 성능 상으로 좋지 않다. 이는 이후에 해결하도록 하고.
 
 BackText는 리스트의 뒷부분부터 하나씩 꺼내 result string을 만들어준다.
 
-![](https://blog.kakaocdn.net/dna/bULn7E/btqDn1BC6g4/AAAAAAAAAAAAAAAAAAAAALwucXWwxfiRg86cH3Yl_ydcPlf5zt4ijlh0_9abUw5q/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=%2BsJra8vknKvEvKId%2BZ%2Bhebj0Sk0%3D)
-![](https://blog.kakaocdn.net/dna/oezfh/btqDogecuRV/AAAAAAAAAAAAAAAAAAAAAEDWWtZZOd-Iao4gAYHILepAEynL5TvZclzSkW0ypDo_/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=kYlgpBf8Px0zIXO%2B3v%2B%2FFLHSXx4%3D)
+![](../media/95913613f0c8563d.png)
+![](../media/3f1ccb200bcf0f04.gif)
 
 해결... 해결하였다...
 

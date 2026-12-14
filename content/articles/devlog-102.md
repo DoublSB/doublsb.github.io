@@ -1,5 +1,5 @@
 ---
-title: '해치웠나(Did we get it) 제작일지 #05'
+title: '해치웠나?! Unity 제작일지 (개발 중단) #05'
 summary: 오늘은 제작일지라기보단 계획에 가깝다.
 source: https://doublsb.tistory.com/102
 category: 개발 일지
@@ -9,11 +9,13 @@ properties:
   원문: https://doublsb.tistory.com/102
 ---
 
+> 이 글은 개발을 중단한 Unity 버전의 제작일지입니다. 게임잼에 공개한 버전은 RPG Maker MV로 만들었습니다.
+
 오늘은 제작일지라기보단 계획에 가깝다.
 
 SRPG이다보니 좌표 중심의 구현을 하려 하는데, 헷갈리는 게 한 둘이 아니라서 써보면서 생각하려 한다.
 
-![](https://blog.kakaocdn.net/dna/bEH1qn/btqOtZ0i7Ut/AAAAAAAAAAAAAAAAAAAAAO4m1_KWqQ2a_XqZlYzgBTQZmXkImLghRlOSYK_rCFV1/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=OEsLClFI%2FHU3ltF7UBPu13cX4Oc%3D)
+![](../media/dfac920ef6f3e185.png)
 
 우선 이 맵부터. Size로는 10x5의 맵이다.
 
@@ -37,7 +39,7 @@ SRPG이다보니 좌표 중심의 구현을 하려 하는데, 헷갈리는 게 �
 
 게임 도중에 사라질 수도 있고, 이동할 수도 있다.
 
-![](https://blog.kakaocdn.net/dna/b2c9cn/btqOtg2zz2v/AAAAAAAAAAAAAAAAAAAAAChivxabno2Kr-A75z6MHzHg-H1Oesm7XupO5RUtwnzX/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=NehIKAtdO6qZPl6PqCnrqfdwSUI%3D)
+![](../media/1c3e9506d5bba19b.png)
 
 지금은 아무런 생각 없이 오브젝트를 맵 하위에 두고 있었으나, 이러면 움직일 때 문제가 된다.
 
@@ -49,7 +51,7 @@ SrpgCore에서 좌표를 키로 두고, 오브젝트 정보를 저장해두면 �
 
 해당 좌표로 캐릭터가 이동할 수 있는지 알아보려면, 리스트를 모두 조사해서 결과값을 얻어내면 되겠지.
 
-![](https://blog.kakaocdn.net/dna/c5MZbx/btqOvfuQeEQ/AAAAAAAAAAAAAAAAAAAAABvIBTRtVx9Yk3DxivryB68pId7ObCHFaQGaZTs7ErrY/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=RB2PFpBmhcGmf0VmztOKvRvgxZg%3D)
+![](../media/d072e24a74c31ecd.png)
 
 예시
 

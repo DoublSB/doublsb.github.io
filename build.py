@@ -1,5 +1,7 @@
 """Generate standalone portfolio pages from content/**/*.md."""
 from calendar import monthrange
+import filecmp
+import hashlib
 import json
 import re
 from datetime import datetime
@@ -9,6 +11,8 @@ from string import Template
 from urllib.parse import parse_qs, quote, urlsplit
 
 import markdown
+from markdown.extensions.toc import TocExtension, slugify_unicode
+from markdown.treeprocessors import Treeprocessor
 import yaml
 
 ROOT = Path(__file__).resolve().parent
@@ -20,9 +24,32 @@ GROUPS = {
 }
 
 
+class ArticleHeadings(Treeprocessor):
+    def run(self, root):
+        # Imported posts use empty headings for spacing and headings for commit links.
+        for heading in root.iter():
+            if not re.fullmatch(r"h[1-6]", heading.tag):
+                continue
+            text = "".join(heading.itertext()).strip()
+            if not text or (len(heading) == 1 and heading[0].tag == "a"
+                            and text == "".join(heading[0].itertext()).strip()):
+                heading.tag = "p"
+
+
 def read_post(path):
     _, header, body = path.read_text().split("---\n", 2)
-    return yaml.safe_load(header), markdown.markdown(body, extensions=["extra", "sane_lists"])
+    extensions = ["extra", "sane_lists"]
+    article = path.parent.name == "articles"
+    marker = "[TOC]" in body.splitlines()
+    if article or marker:
+        extensions.append(TocExtension(title="목차", slugify=slugify_unicode))
+    md = markdown.Markdown(extensions=extensions)
+    if article:
+        md.treeprocessors.register(ArticleHeadings(md), "article_headings", 6)
+    rendered = md.convert(body)
+    if article and not marker and md.toc_tokens:
+        rendered = md.toc + rendered
+    return yaml.safe_load(header), rendered
 
 
 def write_page(path, title, main, root="", extras=""):
@@ -58,6 +85,8 @@ def youtube_video(body):
 
 
 def project_preview(post, body):
+    if post.get("card_gif"):
+        return f' data-gif="{asset(post["card_gif"], "")}"'
     video = post.get("steam_preview") or youtube_video(body)
     if video:
         preview = post.get("preview_gif")
@@ -79,7 +108,7 @@ def detail_media(post, body):
     youtube = youtube_video(body)
     if youtube:
         poster = (f'<img class="entry-poster" src="{asset(post["cover"], "../")}" alt="" fetchpriority="high">'
-                  if post.get("cover") else "")
+                  if post.get("cover") and not post["cover"].lower().endswith(".gif") else "")
         return f'<div class="entry-video">{poster}<iframe class="entry-media" data-youtube="{escape(youtube)}" title="{title} 영상" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></div>'
     gif = post.get("preview_gif") or post.get("cover", "")
     if gif.lower().endswith(".gif"):
@@ -92,16 +121,19 @@ def project_period_html(post):
     start, end = project_dates(post)
     if start == datetime.min:
         return escape(period)
-    month_only = " – " in period
+    date_format = "%Y.%m" if " – " in period else "%Y.%m.%d"
+    last = "진행 중" if period.endswith("진행 중") else end.strftime(date_format)
+    return f'<span class="period-date">{start.strftime(date_format)} ~ {last}</span>'
 
-    def label(date):
-        month = f"{date.year}년 {date.month}월"
-        return month if month_only else f"{month} {date.day}일"
 
-    last = "진행 중" if period.endswith("진행 중") else label(end)
-    return (f'<span class="period-date"><small>시작</small><span>{label(start)}</span></span>'
-            f'<span class="period-date"><small>종료</small><span>{last}</span></span>'
-            f'<span class="period-date period-total"><small>총 기간</small><span>{format_months(rounded_months((end - start).days + 1))}</span></span>')
+def same_image(left, right):
+    if left == right:
+        return True
+    # Imported GIFs can have different filenames for identical bytes.
+    if not all(re.fullmatch(r"\.\./media/[^/\\]+\.gif", src, re.I) for src in (left, right)):
+        return False
+    paths = [ROOT / "item" / unescape(src) for src in (left, right)]
+    return all(path.is_file() for path in paths) and filecmp.cmp(*paths, shallow=False)
 
 
 def detail_content(post, body, back, root, media=""):
@@ -116,10 +148,15 @@ def detail_content(post, body, back, root, media=""):
         if text.startswith(("https://", "http://")):
             text = f'<a href="{text}">{text}</a>'
         label = escape(key)
-        if key == "프로젝트 기간" and properties.get("상태"):
-            status = escape(str(properties["상태"]))
-            label = (f'<span class="period-label">{label}<span class="status-chip" '
-                     f'data-status="{status}">{status}</span></span>')
+        if key == "프로젝트 기간":
+            status = escape(str(properties.get("상태", "")))
+            chip = f'<span class="status-chip" data-status="{status}">{status}</span>' if status else ""
+            start, end = project_dates(post)
+            duration = ""
+            if start != datetime.min:
+                elapsed = format_months(rounded_months((end - start).days + 1))
+                duration = f'<strong class="period-duration">{elapsed}</strong>'
+            label = f'<span class="period-label">{label}{chip}{duration}</span>'
         rows.append(f"<dt>{label}</dt><dd>{text}</dd>")
     metadata = "<dl>" + "".join(rows) + "</dl>" if rows else ""
     heading = f'<h1>{title}</h1>'
@@ -130,10 +167,17 @@ def detail_content(post, body, back, root, media=""):
     if root == "../":
         if metadata:
             metadata = f'<details open><summary>상세 정보</summary>{metadata}</details>'
-        if cover:
+        preview = re.match(r'<img class="entry-media" src="([^"]+)"', media)
+        shown = [preview.group(1)] if preview else []
+        if cover and not any(same_image(cover, src) for src in shown):
             heading = f'<img class="entry-header-image" src="{cover}" alt="">' + heading
-            # Older imports also put the cover in a standalone body paragraph.
-            body = re.sub(r'<p>\s*<img\b[^>]* src="' + re.escape(cover) + r'"[^>]*>\s*</p>', '', body, count=1)
+            shown.append(cover)
+        if shown:
+            body = re.sub(
+                r'<p>\s*<img\b[^>]* src="([^"]+)"[^>]*>\s*</p>',
+                lambda m: "" if any(same_image(m[1], src) for src in shown) else m[0],
+                body,
+            )
         heading = f'<div class="entry-properties">{heading}{metadata}</div>'
     else:
         heading += metadata
@@ -174,6 +218,17 @@ def project_dates(post):
     except ValueError:
         pass
     return datetime.min, datetime.min
+
+
+def personal_date(post):
+    _, end = project_dates(post)
+    if end != datetime.min:
+        return end
+    props = post.get("properties", {})
+    # Some short projects only specify a month or an approximate range.
+    period = props.get("프로젝트 기간") or props.get("제작 시기", "")
+    months = re.findall(r"\b\d{4}\.(?:0[1-9]|1[0-2])\b", str(period))
+    return datetime.strptime(months[-1], "%Y.%m") if months else datetime.min
 
 
 def rounded_months(days):
@@ -225,40 +280,52 @@ def project_timeline(companies):
     return '<div class="company-timeline">' + "".join(groups) + '</div>'
 
 
-def article_tabs(by_year):
-    tabs, panels = [], []
-    for index, (year, rows) in enumerate(by_year.items()):
-        selected = index == 0
-        tab = f"year-tab-{index}"
-        panel = f"year-panel-{index}"
-        tabs.append(f'<button role="tab" id="{tab}" aria-controls="{panel}" '
-                    f'aria-selected="{str(selected).lower()}" tabindex="{0 if selected else -1}">{year}</button>')
-        hidden = "" if selected else " hidden"
-        panels.append(f'<div role="tabpanel" id="{panel}" aria-labelledby="{tab}"{hidden}>'
-                      f'<ul class="article-list">{"".join(rows)}</ul></div>')
-    return ('<div class="article-browser"><div role="tablist" aria-label="작성 연도">'
-            + "".join(tabs) + "</div>" + "".join(panels) + "</div>")
+def article_years(by_year):
+    groups = (
+        f'<div class="article-year"><h3>{year}</h3><ul class="article-list">{"".join(rows)}</ul></div>'
+        for year, rows in by_year.items()
+    )
+    return '<div class="article-years">' + "".join(groups) + '</div>'
 
 
 def build():
-    preview_script = '<script src="project-preview.js"></script>'
+    preview_version = hashlib.sha256((ROOT / "project-preview.js").read_bytes()).hexdigest()[:10]
+    preview_script = f'<script src="project-preview.js?v={preview_version}"></script>'
     sections = []
     entries = {}
+    posts_by_group = {
+        group: [(path, *read_post(path)) for path in (ROOT / "content" / group).glob("*.md")]
+        for group in GROUPS
+    }
+    linked_articles = {
+        slug
+        for group in ("projects", "personal")
+        for _, post, _ in posts_by_group[group]
+        for slug in post.get("related_articles", {})
+    }
     for group, (heading, label) in GROUPS.items():
         items = []
         companies = {}
         by_year = {}
-        posts = [(path, *read_post(path)) for path in (ROOT / "content" / group).glob("*.md")]
+        posts = posts_by_group[group]
         posts.sort(key=lambda item: (item[1].get("order", 0), item[0].stem))
         if group == "articles":
             posts.sort(key=lambda item: article_date(item[1]), reverse=True)
+        elif group == "personal":
+            posts.sort(key=lambda item: personal_date(item[1]), reverse=True)
         for path, post, body in posts:
             key = f"{group}/{path.stem}"
             entries[key] = {"title": post["title"], "html": detail_content(post, body, "", "../", detail_media(post, body))}
+            if post.get("related_articles"):
+                entries[key]["related"] = post["related_articles"]
+            if post.get("unlisted"):
+                continue
             title = escape(post["title"])
             summary = escape(post.get("summary", ""))
             url = "item/index.html?id=" + quote(key)
             if group == "articles":
+                if path.stem in linked_articles:
+                    continue
                 row = f'<li><a href="{url}"><span>{title}</span><small>{summary}</small></a></li>'
                 year = article_date(post).year
                 by_year.setdefault(year if year > 1 else "날짜 미상", []).append(row)
@@ -267,6 +334,13 @@ def build():
             cover_html = f'<img src="{asset(cover, "")}" alt="" loading="lazy">' if cover else ""
             preview = project_preview(post, body)
             contents = f'<div class="project-cover">{cover_html}<h3>{title}</h3><span class="preview-description">{summary}</span></div>'
+            if count := len(post.get("related_articles", {})):
+                contents += (
+                    '<span class="article-count"><svg width="15" height="15" viewBox="0 0 20 20" '
+                    'fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'
+                    '<rect x="4" y="2" width="12" height="16" rx="2"/>'
+                    f'<path d="M7 6h6M7 10h6M7 14h4"/></svg>아티클 {count}편</span>'
+                )
             if group == "projects":
                 props = post.get("properties", {})
                 start, end = project_dates(post)
@@ -275,8 +349,7 @@ def build():
             else:
                 items.append(f'<a class="project-work" href="{url}"{preview}>{contents}</a>')
         if group == "articles":
-            listing = article_tabs(by_year)
-            archive = "".join(f'<h2>{year}</h2><ul class="article-list">{"".join(rows)}</ul>' for year, rows in by_year.items())
+            listing = archive = article_years(by_year)
         elif group == "projects":
             listing = project_timeline(companies)
             archive = listing
@@ -295,6 +368,10 @@ def build():
     write_page(ROOT / "about.html", post["title"] + " — Doublsb", f'<main class="profile">{body}</main>')
     write_page(ROOT / "item/index.html", "Doublsb", '<main class="entry item-detail"><noscript>글을 보려면 JavaScript를 켜 주세요.</noscript></main>',
                "../", '<script src="entries.js"></script><script src="item.js"></script>')
+    for key, entry in entries.items():
+        for slug in entry.get("related", {}):
+            if f"articles/{slug}" not in entries:
+                raise ValueError(f"{key}: missing article {slug}")
     (ROOT / "item/entries.js").write_text("const entries = " + json.dumps(entries, ensure_ascii=False, indent=2) + ";\n")
 
 

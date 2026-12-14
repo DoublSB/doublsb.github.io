@@ -29,8 +29,8 @@ SerializableDictionary 에셋 같은 걸 쓰면 간단하지만, 에셋스토어
 
 **2. DialogAsset 프리팹에 Selector 오브젝트 추가**
 
-![](https://blog.kakaocdn.net/dna/bGuxio/btqKBO2zfej/AAAAAAAAAAAAAAAAAAAAAGqNWvvzx3avFF1lG-RqATIf6yKpL6Tu6ofya4Hcu7Iv/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Pglaozndnysa9k1eT24FIFTkpqc%3D)
-![](https://blog.kakaocdn.net/dna/2q4pe/btqKIoV6iri/AAAAAAAAAAAAAAAAAAAAAFkrQsbJtJ_Ro-kCYoRFv18Cwl7GgGQ8kwPTqauTOpfR/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=zXzpXa9ObpqpkF8tsIKsEfpcBMc%3D)
+![](../media/cd5075250e38ecf2.png)
+![](../media/57e7b0d18268a958.png)
 
 그냥 흔한 수직 레이아웃이다. 아이템 개수에 따라서 세로 길이가 자동으로 늘어나는 식.
 
@@ -38,12 +38,12 @@ SerializableDictionary 에셋 같은 걸 쓰면 간단하지만, 에셋스토어
 
 적용 화면은 아래와 같다.
 
-![](https://blog.kakaocdn.net/dna/cqGIB7/btqKABJctkX/AAAAAAAAAAAAAAAAAAAAAK1AmISiZimCQSWBCs8uAkarHmmQIgFydcZ09vvdzdEA/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=7otRnvRwA%2BmiiY79rYNlZu1bhOk%3D)
+![](../media/37d49f332850848f.png)
 
 **3. DialogManager에 Select 메서드, Result 변수 추가**
 
-![](https://blog.kakaocdn.net/dna/sKmKR/btqKGkl90FN/AAAAAAAAAAAAAAAAAAAAAGAoXyV0YE2vdDbyn8D8x2B-p2bp4gy5Ag8tTlyIPZR8/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=TwlChdre6odWNmDkU8ZjGdJ3yi8%3D)
-![](https://blog.kakaocdn.net/dna/paFah/btqKEzqj04X/AAAAAAAAAAAAAAAAAAAAAHrSOXXZ7Oe8CmcP-xD4YVLtqbJsxCfwZW_ui3-T1B92/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=FNhqbnSxvHN18VgbI8Iirgioce0%3D)
+![](../media/f48ed95a253512f1.png)
+![](../media/643c3c62ffde027b.png)
 
 선택지를 클릭하면 누른 인덱스에 따라 Result에 키가 저장되는 방식.
 
@@ -51,8 +51,8 @@ public이기 때문에 Callback에서 선택지를 참조하면 된다.
 
 아래와 같은 방식으로 사용한다.
 
-![](https://blog.kakaocdn.net/dna/mbcct/btqKEzjxnCe/AAAAAAAAAAAAAAAAAAAAAHVPiGSF01cK0NGJ_3m9jWRHK-s5IahFLvYWG5iszhZK/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=HRWuxq77reRBM0UAeWPj2kT96XU%3D)
-![](https://blog.kakaocdn.net/dna/dN0bRh/btqKy6vPTEO/AAAAAAAAAAAAAAAAAAAAACCphMa-y4fAxH1VnRi26yfsqGkhLkcMjVnTqWZBuGi9/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=IcoG%2Bym4dBWMizeUbM4iE24zE6g%3D)
+![](../media/0a16676b504c8eb5.png)
+![](../media/43233da5e6d0f4f7.png)
 
 ---
 

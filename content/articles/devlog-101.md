@@ -1,8 +1,9 @@
 ---
 title: '[C#] WinForm으로 간단한 카운터 프로그램 만들기'
-summary: 개인적인 용도로 메모용의 카운터가 필요했는데, 가볍고 작게 만들어진 프로그램이 없어서 직접 만들기로 했다.
+summary: WinForms 카운터의 클릭 지연을 해결하고 레지스트리를 읽고 쓰는 방법을 다뤘다.
 source: https://doublsb.tistory.com/101
 category: 개발 일지
+unlisted: true
 order: -82
 properties:
   발행일: '2020-11-26'
@@ -13,7 +14,7 @@ properties:
 
 아래는 실제 구현된 결과이다.
 
-![](https://blog.kakaocdn.net/dna/dNZlyG/btqOny9bJJY/AAAAAAAAAAAAAAAAAAAAAPXkMDlPlsbiKFxSdbiPQYESUYZRtLWEcK6ysPgAlqJw/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=VJKkzOmHxma%2BBXWwZryWwGk9Bbc%3D)
+![](../media/1ea4959f96b17608.gif)
 
 ---
 
@@ -37,17 +38,17 @@ properties:
 
 윈도우 폼으로 구현했다. 간편하게 GUI 환경에서 프로그램을 만들 수 있어서 선호한다.
 
-![](https://blog.kakaocdn.net/dna/YReNJ/btqOlfa7qX1/AAAAAAAAAAAAAAAAAAAAAC_QLEpP-9Jax0XwyYx0MY3Q_Uuw1dm3hUjWRfavfziI/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=W3Cyyudd9Hq9v%2BPddjD1APXFGHw%3D)
+![](../media/110e2ce7e7d6a7ca.png)
 
 위쪽으로 Label을 배치하고, 아래에는 작은 pictureBox를 달았다.
 
 pictureBox를 눌렀을 때 메뉴가 뜰 수 있도록 contextMenuStrip을 배치했다.
 
-![](https://blog.kakaocdn.net/dna/1WzR9/btqOiAmtzZK/AAAAAAAAAAAAAAAAAAAAALvo5WkXSCS1-b6mmVe2i7sTgkzgbMpL67ZN6MQY_X1x/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=iwt2J0vGPUgsvtN36RWbRbWNJ8I%3D)
+![](../media/c7c376cce10c2c86.png)
 
 Reset을 클릭하면 카운터가 0이 되도록 메서드를 연결하고, Set에는 Dialog Form을 연동했다.
 
-![](https://blog.kakaocdn.net/dna/Ddz0m/btqOizOBh24/AAAAAAAAAAAAAAAAAAAAAOY0Wt3j-AIaks6Sf6C8Qzys5dm8Bri3qZeyvTg7zHkp/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=oED154%2FgY1T%2BzrnnJQDIxgXOTC8%3D)
+![](../media/5ccb651faf99bccd.png)
 
 그렇다. 별로 설명할 것도 없다.
 
@@ -65,7 +66,7 @@ MouseClick에만 메서드를 할당했더니, 두 번 빠르게 클릭했을 �
 
 그래서 MouseClick이랑 MouseDoubleClick 모두에 메서드를 할당했더니 딜레이가 없어졌다 껄껄
 
-![](https://blog.kakaocdn.net/dna/99psH/btqOizOBjuG/AAAAAAAAAAAAAAAAAAAAABVCmyZy6d4IqUi1fgF74BNHy9NT4KbeYAC17tI3CHfA/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=M3XrqIaa2RjErKqkn%2FxrO%2FAP6v0%3D)
+![](../media/3a9e4e35daf8129f.png)
 
 ---
 
@@ -77,7 +78,7 @@ Form.ShowDialog()를 이용하면,
 
 ShowDialog()의 이점은 폼을 대화상자처럼 이용할 수 있다는 것이다.
 
-![](https://blog.kakaocdn.net/dna/bZdcAo/btqOjmBxNSz/AAAAAAAAAAAAAAAAAAAAAIwG1BvY4LQz5Ce5Ky3fFdJvt8LDtRor6KVFwOd8I0uJ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=grBBQ0KjBb3x91diUqKVgOPpuBk%3D)
+![](../media/2dc39bf23da98b08.png)
 
 ShowDialog는 자식 폼의 결과가 전달되기 전까지 부모 폼을 정지시킨다.
 
@@ -85,7 +86,7 @@ ShowDialog는 자식 폼의 결과가 전달되기 전까지 부모 폼을 정�
 
 처음에는 Form2의 메서드에 Form1의 인스턴스를 연결시키려고 별 짓을 다 했는데 그럴 필요가 없었던 것이다.
 
-![](https://blog.kakaocdn.net/dna/cftwq3/btqOn0dlz2d/AAAAAAAAAAAAAAAAAAAAAH0mZS9G1xhZTnUwwWduOs4sbMRBupyFnHJWnTccZOZt/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=urRVMXenphbFD23xlPqiB%2F7%2BCrI%3D)
+![](../media/580d33a1df3f5a6a.png)
 
 이런 식으로 this.DialogResult에 결과만 연결해주면 끝.
 
@@ -95,7 +96,7 @@ ShowDialog는 자식 폼의 결과가 전달되기 전까지 부모 폼을 정�
 
 폼 Load 메서드에 textbox.Focus()만 연결해주면 되는 줄 알았는데, 한 가지를 더 해야 했다.
 
-![](https://blog.kakaocdn.net/dna/eybODb/btqOoNLBW1r/AAAAAAAAAAAAAAAAAAAAACB-jOVRvgQKHCdBC5asqX63w8yeXgZJXzCpVvIkfUpd/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1pZCq%2B6BCCT%2FT13PyUVsxfkw3yA%3D)
+![](../media/86e1b99cc1fb50b3.png)
 
 this.ActiveControl에 먼저 컨트롤을 할당해주어야만 Focus가 가능했다.
 

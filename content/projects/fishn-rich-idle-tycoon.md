@@ -4,8 +4,10 @@ summary: 물고기를 잡아 판매하는 하이브리드 캐주얼
 order: 3
 category: 기업 프로젝트
 source: https://doublsb.super.site/기업-프로젝트/fishn-rich-idle-tycoon
-preview_gif: media/fishn-rich-preview.gif
+card_gif: media/fishn-rich-preview.gif
 cover: media/771d2baa76e83d98.png
+related_articles:
+  devlog-165: 'URP와 Built-In의 차이 (1) · SRP Batcher'
 properties:
   생성일: Jan 3, 2024 10:00 AM
   상태: 라이브
@@ -24,9 +26,7 @@ properties:
 
 ![image](../media/646a152f34dcfe6a.png)
 
-### 애플 앱스토어 링크
-
-<https://apps.apple.com/us/app/fish-n-rich-idle-tycoon/id6473569481>
+[App Store](https://apps.apple.com/us/app/fish-n-rich-idle-tycoon/id6473569481)
 
 ### 프로젝트 소개
 
@@ -39,7 +39,3 @@ properties:
 - 일꾼 AI 시스템 구현
 - 튜토리얼 구현
 - 기타 아웃게임 / UI 구현
-
-### 해당 프로젝트에서 겪었던 사례 블로그 포스팅
-
-- [URP는 Built-In과 뭐가 다른가? (1) : SRP Batcher](https://doublsb.tistory.com/165)

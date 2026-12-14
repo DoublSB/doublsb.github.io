@@ -29,19 +29,19 @@ properties:
 
 #1 DialogText Class
 
-![](https://blog.kakaocdn.net/dna/EAsWn/btqDnwHIAFB/AAAAAAAAAAAAAAAAAAAAAHovtEi9gF_-0VHbtoLde8P3-PobMGC6wiilyCUOXgyW/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1Yp1F1dQnz%2BJOWDAyfu5pHFr%2Fuo%3D)
+![](../media/38b262639214651c.png)
 
 으으, 결국 만들었다. DialogText.
 
 string을 Command별로 구분하여 리스트에 집어넣는 클래스라고 보면 된다.
 
-![](https://blog.kakaocdn.net/dna/kGCai/btqDoU8YDN2/AAAAAAAAAAAAAAAAAAAAAJViluR5HUlDg5Ee6HDY9OOEAbkEp8trJWMXbX7pFYic/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=xpelbOE2syhv6sIr7NCPAKzeLfg%3D)
+![](../media/57d0d009591f50b8.png)
 
 Enum은 아직 임시다. 어떤 처리를 할 것인지 최대한 간단한 Text로 정의해야 할 것 같다.
 
 아무튼 Text가 List<Command> 형태로 변환되었으므로, Manager의 Texting 메서드도 그에 맞게 변화했다.
 
-![](https://blog.kakaocdn.net/dna/b1aLqr/btqDnwgFBgL/AAAAAAAAAAAAAAAAAAAAAC960a2L7PiSAAtnCis3Ewi2o1IJtlEYGhsfXUnTWBm0/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=ia44Sx1FhXg2poDEtj%2FQLDdBFyE%3D)
+![](../media/793142bd0719f76c.png)
 
 어쨌든 텍스트를 표시하기 위해서는 아래와 같이 작성하면 된다.
 

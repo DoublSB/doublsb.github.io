@@ -7,6 +7,9 @@ category: 기업 프로젝트
 source: https://doublsb.super.site/기업-프로젝트/virtual-coding-game-v2
 preview_gif: media/601d9a655c4ad946.gif
 cover: media/601d9a655c4ad946-still.jpg
+related_articles:
+  devlog-112: 프로젝트 회고록
+  devlog-113: TextMesh Pro 아이콘 동적 생성
 properties:
   생성일: Aug 8, 2021 10:45 AM
   상태: 라이브
@@ -50,8 +53,3 @@ properties:
 - 3D 모델의 빠른 최적화를 위한 단계별 유니티 에디터 스크립트 작성/적용
 - 3D 모델이 정상적으로 작동하는지 확인하기 위한 모델 테스트 씬 개발
 - 기존 프로젝트의 전체 UI/UX를 개선, UI 애니메이션 추가 개발
-
-### 관련 블로그 포스트
-
-- [TextMesh Pro SpriteAsset을 동적으로 생성 또는 변경하기](https://doublsb.tistory.com/113)
-- [프로젝트 회고록](https://doublsb.tistory.com/112)

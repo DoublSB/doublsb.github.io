@@ -16,28 +16,6 @@ for (const gallery of document.querySelectorAll('.gallery')) {
   }
 }
 
-const yearTabs = Array.from(document.querySelectorAll('.article-browser [role="tab"]'));
-function selectYear(selected) {
-  for (const tab of yearTabs) {
-    const active = tab === selected;
-    tab.setAttribute('aria-selected', String(active));
-    tab.tabIndex = active ? 0 : -1;
-    document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
-  }
-}
-yearTabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => selectYear(tab));
-  tab.addEventListener('keydown', event => {
-    const count = yearTabs.length;
-    const targets = {ArrowLeft:(index + count - 1) % count, ArrowRight:(index + 1) % count, Home:0, End:count - 1};
-    if (!Object.hasOwn(targets, event.key)) return;
-    event.preventDefault();
-    const next = yearTabs[targets[event.key]];
-    selectYear(next);
-    next.focus();
-  });
-});
-
 const shortcuts = Array.from(document.querySelectorAll('.section-nav a:not([href="#about"])'));
 const sections = shortcuts.map(link => document.getElementById(link.hash.slice(1)));
 const header = document.querySelector('header');
@@ -101,11 +79,19 @@ for (const link of [...shortcuts, aboutLink]) {
       displayView();
       return;
     }
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
     destination = link;
     markShortcut(link);
+    document.querySelector(link.hash).scrollIntoView({
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
   });
 }
-window.addEventListener('popstate', displayView);
+window.addEventListener('popstate', () => {
+  destination = null;
+  displayView();
+});
 displayView();
 function resumeScrollTracking() {
   destination = null;

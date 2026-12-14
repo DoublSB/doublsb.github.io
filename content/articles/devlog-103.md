@@ -43,13 +43,13 @@ properties:
 
 본업이 기획자는 아니지만 혼자 만들 생각이었으므로 간만에 카카오 오븐을 꺼내서 UI/UX를 구상했다.
 
-![](https://blog.kakaocdn.net/dna/9Zv4R/btqPdR9e9Zr/AAAAAAAAAAAAAAAAAAAAALdEAb0FF_VEIhqFVcykji5bVLaSmpVo2in3Bj_ZC79L/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Y%2BuCi0VzpRA36LtbVOK5p4zcBDo%3D)![](https://blog.kakaocdn.net/dna/ddOiMT/btqPiaGv6N2/AAAAAAAAAAAAAAAAAAAAAD_1ZVx2LZCpMF8PlZOixhdHcQNRO6l4PJGQ4QKp8Y1g/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=cSPIXwzkzhDeZzKhZBrlRH0ld3M%3D)![](https://blog.kakaocdn.net/dna/pgyxh/btqPgHSajA1/AAAAAAAAAAAAAAAAAAAAADib9RP7d_zhzVpulEjVZHBKhhWCFue8lIfwcQwtSjQp/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=RnEKEdLRsgMOFlh603eyYmQH3hc%3D)![](https://blog.kakaocdn.net/dna/bzr5SU/btqPdROTSGA/AAAAAAAAAAAAAAAAAAAAAIhuGDHfzPd_m7QezGoZD530R34KCHyVEjQtua_67ozE/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=p9fjhpo3PTWVYPz0n%2BzlQaJXDr4%3D)
+![](../media/5c9366fe4fea3980.png)![](../media/6ed2e7d44f6e18f2.png)![](../media/502e16ad5efe38f2.png)![](../media/13af3ae8c7aa4f9a.png)
 
 조건을 고려하다보니 매칭 화면에 3개의 체크박스가 들어갔는데, '인원수 다름 허용'의 용어가 어색하긴 하다.
 
 명칭을 여러가지 생각해봐야겠다.
 
-![](https://blog.kakaocdn.net/dna/dacsif/btqPqkIkI9F/AAAAAAAAAAAAAAAAAAAAANwL6HV2Y5KkxnftvpYdkpew_hJlE6qVnvkTXlCnQuB5/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=3JVBZpZgdYqnuvf0q8RCDmYJwOg%3D)
+![](../media/3a4add542429ee0e.png)
 
 설정 탭에는 개발자 정보와 초기화 설정이 들어간다.
 

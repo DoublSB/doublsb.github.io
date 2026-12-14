@@ -11,13 +11,13 @@ properties:
 
 일단 기초적인 구현은 했다.
 
-![](https://blog.kakaocdn.net/dna/CdgrW/btqP0tRYxFS/AAAAAAAAAAAAAAAAAAAAAI7e6OTZqJOBMxz24szUnfKWdcHPTRa7vEogr-kEK4LG/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=GulgKnUu8mhHz9P%2BuhJvW6NpIgw%3D)
+![](../media/10b89a1115ddf34c.gif)
 
 유저 추가, 유저 선호 반영, 랜덤 매칭, 유저 삭제 등의 기능이 구현되어 있는 것을 확인할 수 있다.
 
 사이퍼즈 API와의 연동도 수행했는데, 내가 검색한 유저가 실제로 존재하는지 여부를 확인한다.
 
-![](https://blog.kakaocdn.net/dna/5y0vZ/btqP0slfyur/AAAAAAAAAAAAAAAAAAAAAKzOM8mopTd9J0lFprMuIOEEpnvki3mu7ityCg9jgsJC/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=uLunmFLcej4%2Frvj1Lx6WNR9Gqgs%3D)
+![](../media/448b53fae424a2e4.gif)
 
 선호하는 유저끼리 매칭되게 하는 부분이 조금 골칫덩이였는데, 해당 유저들은 묶어서 그룹으로 만들었다.
 
@@ -41,7 +41,7 @@ properties:
 
 어떻게 좋은 조합을 자동으로 맞춰낼 수 있게 구현하느냐, 그걸 잘 모르겠다.
 
-![](https://blog.kakaocdn.net/dna/ckGNzG/btqPTCQhIiR/AAAAAAAAAAAAAAAAAAAAALLw-syUNGs5pywDSVdpqXAtmN2KF9dsW2RdPY7gszQv/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=2FIW1ET7jKsN7ZKZVHy2YwnelhY%3D)
+![](../media/154e5189e6f7b84f.png)
 
 기획에서는 최우선 조합의 리스트가 보여지는데, 처음에는 막연하게 점수제 구현을 생각했었다.
 

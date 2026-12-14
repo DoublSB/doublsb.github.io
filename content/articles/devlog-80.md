@@ -39,7 +39,7 @@ properties:
 
 일단 글은 처음 시작하는 것처럼 쓰고 있지만, 사실 기존에 조금 작업했던 게 있었다.
 
-![](https://blog.kakaocdn.net/dna/db562S/btqDfCPeEuW/AAAAAAAAAAAAAAAAAAAAAMgbx5Bi4cFKlt8hBpysotgO_iWDIo9qX1bA13810JFl/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=4qzFSU%2Fr1QaGo8XHP55oUuSl9N8%3D)
+![](../media/d063bf64ba9f736e.gif)
 
 위에서 언급했던 목표 중 1, 2, 3은 이미 개발했었다.
 
@@ -55,7 +55,7 @@ Show("이것은 대화창이다. [Sad]하지만 '언젠가는' 완성되겠지. 
 
 이 때가 4달 전이었는데, 당시 나는 enum 예찬론자였다.
 
-![](https://blog.kakaocdn.net/dna/em0dTR/btqDiaqtJyX/AAAAAAAAAAAAAAAAAAAAAK1myABIPTDMPxZLwh00R1xmxvfIBICpQ5VSp_y7JgrD/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=g7zBf2fL52f9czgbpOZDl%2F07xcE%3D)![](https://blog.kakaocdn.net/dna/kXthz/btqDf2tk7o9/AAAAAAAAAAAAAAAAAAAAAOF8Erm2y-6UinuxdEeM_QE1gTMo7M0AdlflecFEOEuO/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=9axUfaeQfpaesMzLjBRrjtu5uOQ%3D)
+![](../media/20b083c5b2cde51a.png)![](../media/444839eaa1c40967.png)
 
 그래서 감정을 Enum으로 만들어 놓고, 해당 Enum에 따라 Character Class가 그 감정에 맞는 이미지를 보여줄 수 있도록 유니티 커스텀 에디터를 적용해 둔 상태였다. 이렇게 하고 Emotion Enum만 수정한다면, 분명 유지보수하기 쉬우리라 생각한 탓이었다.
 
@@ -63,7 +63,7 @@ Show("이것은 대화창이다. [Sad]하지만 '언젠가는' 완성되겠지. 
 
 또한 Enum으로 감정을 만들어 커스텀 에디터에 연동하는 것은 완벽한 구조가 아니었다. 실제로 Enum은 숫자로 이루어져 있기 때문에, Emotion의 중간값을 지우기만 해도 다음과 같이 Cynical이 밀려 사라지는 문제가 발생했다.
 
-![](https://blog.kakaocdn.net/dna/AnQHL/btqDf2tlerL/AAAAAAAAAAAAAAAAAAAAAGA3hnlFB6GUzWEVKuiwZj9XZATQOgY4xbiORloogArn/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=FoPpUNioeclbsZDwW4l5DCuvgkM%3D)![](https://blog.kakaocdn.net/dna/ZTFh4/btqDhvVWcZt/AAAAAAAAAAAAAAAAAAAAAJMWI3yl7wbIBeJdIup9dQQdRX6z3srXcY1P1dDLSMlp/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=2B9hir704r8pVMpWJVOWOt87wRc%3D)
+![](../media/4e51daf44f92c2cd.png)![](../media/6c38fff57b8fc3eb.png)
 
 이걸 유념하고 쓴다면 문제는 없으나, Asset으로 개발할 생각을 가지고 있는 나는 이 구조를 데이터 기반으로 뜯어 고치기로 했다. 그 경우 해결해야 하는 문제는 다음과 같다.
 

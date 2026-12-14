@@ -5,6 +5,8 @@ order: 6
 category: 기업 프로젝트
 source: https://doublsb.super.site/기업-프로젝트/coin-match
 cover: media/2bf3ec2d85df36a2.png
+related_articles:
+  devlog-144: UniTask 파헤치기
 properties:
   생성일: Jan 30, 2023 4:08 PM
   상태: 라이브
@@ -17,9 +19,7 @@ properties:
 
 [영상 보기](https://www.youtube.com/embed/8SnotyePdJI?feature=oembed)
 
-### 구글 플레이스토어 링크
-
-<https://play.google.com/store/apps/details?id=com.cookapps.cash.match3>
+[Google Play](https://play.google.com/store/apps/details?id=com.cookapps.cash.match3)
 
 ### 프로젝트 소개
 
@@ -30,7 +30,3 @@ properties:
 
 - 실시간 멀티 스왑 가능한 3매치 **전체 인게임 구조 설계 및 개발**
 - 웹소켓 통신을 이용한 비동기 멀티플레이어 클라이언트 구현
-
-### 해당 프로젝트에서 겪었던 사례 블로그 포스팅
-
-- [UniTask 파헤치기](https://doublsb.tistory.com/144)

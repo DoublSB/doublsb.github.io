@@ -25,7 +25,7 @@ How We Die 회고, 개발편이다. 프로젝트 내내 다른 부분에서 고�
 
 다만 이렇게 소 잃고 외양간 고치는 방식은 플레이어도 고통이고 나도 고통이니 차기작을 한다면 얼리억세스로 개발하거나 QA 업체에 컨택을 해야 할 것 같다. ^Q^...
 
-![](https://blog.kakaocdn.net/dna/dtABLc/btsJ0r0fzLo/AAAAAAAAAAAAAAAAAAAAAMb1rdsN7wzWMZWl6OcV6nx7JDT7qC2tp3dxiNZ_RYgS/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=fRkrrpZwMKwqlOmgm8lNkHV1HXo%3D)
+![](../media/2165a9ce169947f2.png)
 
 센트리 로그 화면. 플레이에 영향은 없지만 아직 씬 전환으로 인한 UniTask 널 레퍼 문제가 남아있다
 
@@ -47,11 +47,11 @@ How We Die 회고, 개발편이다. 프로젝트 내내 다른 부분에서 고�
 
 [BakingSheet](https://github.com/cathei/BakingSheet)를 사용하면서 너무 행복했는데, 컬럼 안의 컬럼을 만들 수 있었기에 컬럼명을 Param\_1, Param\_2로 쓰는 자동으로 이마치기가 발생하는 작업을 하지 않아도 되었기 때문이다. 데이터는 구글 스프레드시트로 작업하고 로컬 데이터로 만들어 관리했다.
 
-![](https://blog.kakaocdn.net/dna/bzblbl/btsJ0O8Qxf9/AAAAAAAAAAAAAAAAAAAAAMSgkY15dNC7Q6IdjH-SV28RGFLZmjX3Fz-R-GDjlIii/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=%2FNOjSEOcSCHPo5eSjwUsSjed5Us%3D)
+![](../media/38e07ce8e08dd3d6.png)
 
 카드 데이터
 
-![](https://blog.kakaocdn.net/dna/v6TXU/btsJZLL1zBI/AAAAAAAAAAAAAAAAAAAAAOItHnOdxfhjPhO_r8wcB-83k03xyW3X7tY1Z-UTMhp7/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1NZoXwp57CkTWYs4bqrd7y4F91c%3D)
+![](../media/e9d3b27a633268ea.png)
 
 선택지 데이터
 
@@ -124,7 +124,7 @@ OnAction()을 수행하면 해당 캐릭터에 주사위를 추가함.
 
 그럼 이제 관련 효과를 사용하는 카드를 만든다면 데이터 시트로 가서 넣기만 하면 됨.
 
-![](https://blog.kakaocdn.net/dna/Rvdah/btsJZJ8B9e1/AAAAAAAAAAAAAAAAAAAAAIetuJDqlyl6zOu0tFwmTAz1bOzpfsfuWIkLFeHgBdA4/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=xMp7bb6J%2FBI2fmBEe9jHzzIZ%2FmU%3D)
+![](../media/21c6a10131105eda.png)
 
 도넛, 초코바는 22번 스킬 ID를 사용하고, 파라미터에 1이 들어가있는 것을 확인할 수 있다.
 

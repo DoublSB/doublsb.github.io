@@ -1,5 +1,5 @@
 ---
-title: '해치웠나(Did we get it) 제작일지 #02'
+title: '해치웠나?! Unity 제작일지 (개발 중단) #02'
 summary: 에디터 개발 진행중이다.
 source: https://doublsb.tistory.com/98
 category: 개발 일지
@@ -9,7 +9,9 @@ properties:
   원문: https://doublsb.tistory.com/98
 ---
 
-![](https://blog.kakaocdn.net/dna/b7c5WV/btqNcFoJtr2/AAAAAAAAAAAAAAAAAAAAAAwJq8n2PJyluNRmIj104gtLiSveNZGpRsBkhKiBKwQo/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=mCtJBuD%2FbyeFRM%2Fj%2BVndpZDLBAU%3D)
+> 이 글은 개발을 중단한 Unity 버전의 제작일지입니다. 게임잼에 공개한 버전은 RPG Maker MV로 만들었습니다.
+
+![](../media/dde81176cf276d76.gif)
 
 에디터 개발 진행중이다.
 
@@ -35,12 +37,12 @@ Private로 작업하니까 코드를 올릴 수 있는 것도 아니고.
 
 결과를 보니, 이전에는 400대를 자랑하던 배칭이 79로 줄었다!
 
-![](https://blog.kakaocdn.net/dna/bgByBD/btqNeIyLnTL/AAAAAAAAAAAAAAAAAAAAAHcIJYQ4GVrfYym5ohemr-0uAxvS1gWh1BNB16T9nKhI/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=BfIBo94BknI%2F1oACXP2EFP1ECNw%3D)
+![](../media/b9f1589bf43a9887.png)
 
 생각이 틀리지 않아서 다행이었다.
 
 다만 색이 죽는 문제가 있는데, 이건 내일 해결해봐야 할 것 같다.
 
-![](https://blog.kakaocdn.net/dna/IGL7w/btqNf6Mqk9O/AAAAAAAAAAAAAAAAAAAAACnpaBX6LXCxpPbIFz8SGutnR8OlgIqDyDiKc2xM44Kd/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=n6iEfsYIu21T0K96LJc7EMX9twg%3D)![](https://blog.kakaocdn.net/dna/3mJkB/btqNfriX8dH/AAAAAAAAAAAAAAAAAAAAAJe69K-Sb2fpB041lqNPFUWQG7xap89AbQ-8Kyo5pYGG/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=rNdBzubRTdENt%2BLTA5NnulD8w7U%3D)
+![](../media/19d3a3609050ba03.png)![](../media/a3078db50ba4aa9d.png)
 
 라이트맵을 적용했더니 색이 죽었다

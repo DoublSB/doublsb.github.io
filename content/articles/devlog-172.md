@@ -1,4 +1,5 @@
 ---
+unlisted: true
 title: 덱빌딩 로그라이크 Roll the Die 작업중인 썰
 summary: 길게는 못 쓰고 소식 공유 정도.정식 출시도 아닐 뿐더러 개발을 해야 된다.
 source: https://doublsb.tistory.com/172
@@ -15,7 +16,7 @@ properties:
 
 3월 4일부터 시작해서 빡빡한 생을 달렸다.
 
-![](https://blog.kakaocdn.net/dna/b6BJAf/btsIG8HynBJ/AAAAAAAAAAAAAAAAAAAAAEqJEjHxRqd96gRjuAANDFwD0opaR1rb89oZ9hq6BWqc/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=uO0HfcMdmoMmZ8YjB5BwvpBFJSk%3D)
+![](../media/02c75b1e2c550b13.png)
 
 6월에 작성한 마일스톤
 
@@ -31,49 +32,37 @@ properties:
 
 일단 스팀에 프롤로그 출시했고,
 
-<https://store.steampowered.com/app/3071180/Roll_The_Die_Prologue/?l=koreana>
-
-[Roll The Die: Prologue on Steam
-
-Pack your bag with good tools, modify your character's dice, and reach the end of the story.
-
-store.steampowered.com](https://store.steampowered.com/app/3071180/Roll_The_Die_Prologue/?l=koreana)
+[Steam 상점 · Roll The Die: Prologue](https://store.steampowered.com/app/3071180/Roll_The_Die_Prologue/?l=koreana)
 
 텀블벅 펀딩도 열었고,
 
-<https://www.tumblbug.com/rollthedie>
-
-[보드게임 감성 주사위 로그라이크 <Roll the Die>
-
-친구들과 즐겼던 게임이 현실이 되다?! 보드게임/TRPG 감성 덱빌딩 로그라이크
-
-www.tumblbug.com](https://www.tumblbug.com/rollthedie)
+[텀블벅 펀딩 · Roll the Die](https://www.tumblbug.com/rollthedie)
 
 BIC 선정되서 관련 서류작업이랑 데모 업로드까지 했다.
 
-![](https://blog.kakaocdn.net/dna/PsBGe/btsIGymwr6Y/AAAAAAAAAAAAAAAAAAAAAAaIyrjhVVDeAsMJezkYqw932035Y52UlchcLqinE906/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=1poCwXBx89ICAM8SzvQPdKP3mPw%3D)
+![](../media/5559abbf1f8a15f2.jpg)
 
 8월도 BIC 때문에 바쁘겠지? 으음... 그래도 개발에는 더 집중할 수 있을 것 같다.
 
 썰 쓰는 김에 개발 변천사 GIF나 늘어뜨려서 한번 봅시다.
 
-![](https://blog.kakaocdn.net/dna/bCqwV9/btsIHGDRWxQ/AAAAAAAAAAAAAAAAAAAAAG7DhKtSGAfkmL7eSRZJa4vWISLZniT8genAU58kgBgh/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=e23U5T8iamSsH8aXNA7fyKIDyZE%3D)
+![](../media/b04ba12a3654f0f3.gif)
 
 3월
 
-![](https://blog.kakaocdn.net/dna/5LGjP/btsIHcwoLNf/AAAAAAAAAAAAAAAAAAAAALFusrEU5GqkZMV1T5J43oUk9EHcUNlrn7eVz9d76wP4/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=rPAyIERqjcSWeXtaWqQYPyCNj1Q%3D)
+![](../media/43a3b0dc9c6d94aa.gif)
 
 3월 중반
 
-![](https://blog.kakaocdn.net/dna/bGR7FF/btsIH2fv3Fd/AAAAAAAAAAAAAAAAAAAAAGGVllVJMvfiL2uNKtMF7K2JP040lBBDaRjPQo5Amx_g/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=RiR8j8s1jMvjtK1HmUpl4OcIfS0%3D)
+![](../media/1e10c25dcd34696f.gif)
 
 4월 말
 
-![](https://blog.kakaocdn.net/dna/dtdrNy/btsIHdveQ5C/AAAAAAAAAAAAAAAAAAAAAP5o1sES_NPaRQrmVbngI503rEsvogVhFRSqlAFjXqkK/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=KSC6PcExw8D%2FOjWzVEMBDES1QPE%3D)
+![](../media/ad7b4fea7115c635.gif)
 
 5월 말
 
-![](https://blog.kakaocdn.net/dna/kGC2K/btsIF98zBwg/AAAAAAAAAAAAAAAAAAAAAN7Cv3NLJ-9Fl8xtHAAlk05FfFV64LnA_sR99DfXtx7D/img.gif?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1796050799&allow_ip=&allow_referer=&signature=Gj129Z3LpNTjS%2FPBlxkLAZDtSps%3D)
+![](../media/88f6946a654d8f6c.gif)
 
 6월 말
 

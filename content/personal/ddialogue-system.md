@@ -5,6 +5,21 @@ order: 16
 category: 개인 프로젝트 및 게임잼
 source: https://doublsb.super.site/개인-프로젝트-및-게임잼/ddialogue-system
 cover: media/dc14eb1ac8dbcf6a.png
+related_articles:
+  devlog-80: 프로젝트 분석
+  devlog-81: 클래스 설계
+  devlog-82: Property Drawer 알아보기
+  devlog-83: Property Drawer 구현하기
+  devlog-84: 커맨드 밑작업 (1)
+  devlog-85: 커맨드 밑작업 (2), (3)
+  devlog-86: 커맨드 구현 (1), (2)
+  devlog-87: 커맨드 구현 (3)
+  devlog-88: 문장 데이터 불러오기
+  devlog-89: 태그 오류 해결하기
+  devlog-90: 리팩터링
+  devlog-91: 프리팹 작업
+  devlog-94: 에셋 스토어 업로드
+  devlog-96: 선택지 시스템 업데이트
 properties:
   생성일: Aug 3, 2021 12:49 PM
   상태: 공개
@@ -29,11 +44,9 @@ properties:
 - 스킵 가능 여부 설정
 - 선택지 시스템
 
-### 링크
+[Unity Asset Store](https://assetstore.unity.com/packages/tools/gui/d-dialogue-system-167312)
 
-[**에셋 스토어 페이지**](https://assetstore.unity.com/packages/tools/gui/d-dialogue-system-167312)
-
-[**깃허브 페이지**](https://github.com/DoublSB/UnityDialogAsset)
+[GitHub](https://github.com/DoublSB/UnityDialogAsset)
 
 ### 성과
 
@@ -48,11 +61,3 @@ properties:
 ![image](../media/0b1b0093897a5657.png)
 
 ![image](../media/99ae147cc8f7a95b.png)
-
-### 관련 블로그 포스트 일부
-
-- [[Asset 제작 일지] 대화 시스템 만들기 01 : 프로젝트 분석](https://doublsb.tistory.com/80)
-- [[Asset 제작 일지] 대화 시스템 만들기 05 : 커맨드 밑작업 (1)](https://doublsb.tistory.com/84)
-- [[Asset 제작 일지] 대화 시스템 만들기 07 : 커맨드 구현 (1), (2)](https://doublsb.tistory.com/86)
-
-해당 포스트는 14개까지 연재되어 있습니다.

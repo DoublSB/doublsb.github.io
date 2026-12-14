@@ -1,6 +1,6 @@
 ---
 title: 게임회사 리드 개발자 1년차 후기
-summary: 어쩌다보니 운과 타이밍이 잘 겹쳐 현재 재직중인 회사에서 리드 개발자로 일하고 있다.
+summary: 프로젝트 관리와 주니어 육성, 빌드 자동화를 맡으며 리드로서 배운 점을 돌아봤다.
 source: https://doublsb.tistory.com/185
 category: 개발 일지
 order: -99
