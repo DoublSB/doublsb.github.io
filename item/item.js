@@ -17,7 +17,60 @@ const destinations = {
   'github.com': 'GitHub',
 };
 
+function youtubeEmbed(link) {
+  if (!['http:', 'https:'].includes(link.protocol)) return;
+  const host = link.hostname.replace(/^www\./, '');
+  const params = new URLSearchParams(link.search);
+  let id;
+  if (host === 'youtu.be') {
+    id = link.pathname.slice(1);
+  } else if (['youtube.com', 'm.youtube.com', 'youtube-nocookie.com'].includes(host)) {
+    id = link.pathname === '/watch' ? params.get('v') :
+      link.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)\/?$/)?.[1];
+  }
+  if (!id || !/^[\w-]{11}$/.test(id)) return;
+  const time = params.get('start') || params.get('t') || '';
+  const parts = time.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
+  const start = parts && (Number(parts[1] || 0) * 3600 + Number(parts[2] || 0) * 60 + Number(parts[3] || 0));
+  return 'https://www.youtube-nocookie.com/embed/' + id + (start ? '?start=' + start : '');
+}
+
+function embedBodyVideos(root) {
+  const body = root.matches('.body') ? root : root.querySelector('.body');
+  if (!body) return;
+  const trailer = root.querySelector('iframe[data-youtube]')?.dataset.youtube;
+  const seen = new Set();
+  for (const paragraph of body.querySelectorAll('p')) {
+    const text = paragraph.textContent.trim();
+    if (!paragraph.children.length && /^https?:\/\/\S+$/.test(text)) {
+      const link = document.createElement('a');
+      link.href = link.textContent = text;
+      if (youtubeEmbed(link)) paragraph.replaceChildren(link);
+    }
+    for (const link of paragraph.querySelectorAll('a[href]')) {
+      const src = youtubeEmbed(link);
+      if (!src || link.closest('code')) continue;
+      const label = link.textContent.trim();
+      if (trailer?.includes(new URL(src).pathname) ||
+          (label === '영상 보기' && root.querySelector('video.entry-media'))) continue;
+      if (seen.has(src)) {
+        if (text === label && label === '원본 콘텐츠 보기' && paragraph.childElementCount === 1) paragraph.remove();
+        continue;
+      }
+      seen.add(src);
+      const frame = document.createElement('iframe');
+      frame.title = label && label !== link.href ? label : 'YouTube 영상';
+      frame.loading = 'lazy';
+      frame.allowFullscreen = true;
+      frame.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;border:0;margin:1em auto';
+      frame.src = src;
+      paragraph.append(frame);
+    }
+  }
+}
+
 function prepareContentLinks(root) {
+  embedBodyVideos(root);
   const toc = root.querySelector('.toc');
   if (toc) {
     toc.id = 'article-toc';
