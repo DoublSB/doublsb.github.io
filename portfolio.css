@@ -619,3 +619,10 @@ html:has(.photo-viewer[open]){overflow:hidden}
 .photo-canvas{display:flex;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
 .photo-canvas img{flex:none;margin:auto;width:auto;height:auto;max-width:none;max-height:none}
 .photo-canvas.fit img{max-width:100%;max-height:100%;object-fit:contain}
+
+#language{font:700 14px var(--display);border-radius:50%}
+html:lang(en) .item-detail .body summary::after{content:"Show more"}
+html:lang(en) .item-detail .body details[open]>summary::after{content:"Collapse"}
+html:lang(en) #me .stack>div{column-gap:12px}
+html:lang(en) .company-row .project-period{white-space:normal}
+html:lang(en) .entry-properties,html:lang(en) .body{overflow-wrap:anywhere}

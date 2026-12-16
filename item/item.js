@@ -274,6 +274,7 @@ function setFit(enabled) {
   canvas.classList.toggle('fit', enabled);
   fit.setAttribute('aria-pressed', String(enabled));
   fit.textContent = enabled ? '원본 크기' : '화면에 맞추기';
+  if (document.documentElement.lang === 'en') localize(fit);
   canvas.scrollTo(0, 0);
 }
 fit.addEventListener('click', () => setFit(!canvas.classList.contains('fit')));
@@ -391,7 +392,8 @@ if (entry?.related) {
     title.textContent = label;
     reader.append(title, body);
     prepareContentLinks(body);
-    arrangePhotos(body);
+    prepareArticle(body, 'articles/' + slug);
+    localize(reader);
     if (bottom.offsetHeight) {
       bottom.scrollIntoView();
     } else {
@@ -402,4 +404,11 @@ if (entry?.related) {
 }
 
 const initialBody = main.querySelector(':scope > .body');
-if (initialBody) arrangePhotos(initialBody);
+function prepareArticle(body, id) {
+  // These articles use preformatted blocks for prose and prompts.
+  if (['articles/devlog-191', 'articles/devlog-190', 'articles/devlog-186'].includes(id)) {
+    body.querySelectorAll('pre').forEach(block => block.classList.add('translated-notes'));
+  }
+  arrangePhotos(body);
+}
+if (initialBody) prepareArticle(initialBody, key);

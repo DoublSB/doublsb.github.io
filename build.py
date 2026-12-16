@@ -375,7 +375,7 @@ def build():
     (ROOT / "item/entries.js").write_text(payload)
     entries_version = hashlib.sha256(payload.encode()).hexdigest()[:10]
     write_page(ROOT / "item/index.html", "Doublsb", '<main class="entry item-detail"><noscript>글을 보려면 JavaScript를 켜 주세요.</noscript></main>',
-               "../", f'<script src="entries.js?v={entries_version}"></script><script src="item.js"></script>')
+               "../", f'<script src="entries.js?v={entries_version}"></script><script src="item.js"></script><script src="../article-en.js"></script>')
 
 
 if __name__ == "__main__":
