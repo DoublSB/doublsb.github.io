@@ -623,7 +623,10 @@ function readLanguage(fromHistory = false) {
     if (lang === 'en' || lang === 'ko') sessionStorage.setItem('portfolio-language', lang);
     else lang = sessionStorage.getItem('portfolio-language');
   } catch {}
-  setLanguage(lang === 'en' ? 'en' : 'ko');
+  if (lang !== 'en' && lang !== 'ko') {
+    lang = /^ko(?:-|$)/i.test(navigator.language) ? 'ko' : 'en';
+  }
+  setLanguage(lang);
 }
 
 languageButton.addEventListener('click', () => {
