@@ -1,4 +1,8 @@
 const english = {
+  "Coin Match": "Coin Match : Match 3 Master",
+  "Zoey’s Journey": "Zoey's Journey: Match & Design",
+  "Fish’n Rich - Idle Tycoon": "Fish 'n Rich - Idle Tycoon",
+  "Nacho’s Blast": "Nacho's Blast",
   "소개 — Doublsb": "About — Doublsb",
   "신서현": "Seohyun Shin",
   "Unity 개발 리드 · PM": "Unity Development Lead · PM",
@@ -19,7 +23,7 @@ const english = {
   "개발 리드, PM, 아웃게임,": "Development lead and PM responsible for metagame systems,",
   "월드맵 렌더링": "world map rendering",
   ", TA 담당": ", and technical art",
-  "보존계": "Cold Case",
+  "보존계": "Cold Case: Unfinished Sentences",
   "TA 담당. 디더링과 하프톤 효과를 위한": "As technical artist, I developed a",
   "후처리 셰이더 개발": "post-processing shader for dithering and halftones",
   "실험게임 페스티벌 Out of Index 2025에 전시한 개인 작업. 기획,": "A personal project exhibited at Out of Index 2025, an experimental games festival. I handled game design, the",
@@ -46,7 +50,7 @@ const english = {
   "아트팀이 PR로 제안한": "Rewrote and optimized the",
   "바다 셰이더": "ocean shader",
   "의 표현을 유지하면서 코드를 재작성하고 최적화": " the art team submitted in a PR while preserving its look.",
-  "페이크북": "Fakebook",
+  "페이크북": "FAKEBOOK",
   "약 35만 단어": "About 350,000 words",
   "현지화 과정에서": "localized. I",
   "기존 세이브의 한국어 문장을 ID로 변환": "migrated Korean text in existing saves to string IDs",
@@ -77,7 +81,7 @@ const english = {
   "〈암살 말고 암선행〉 캐릭터 12명 일러스트 제작": "Secret Good Deeds · Illustrated 12 characters.",
   "개인 그림 작업 모음 ↗": "Personal artwork ↗",
   "게임 이펙트": "Visual effects",
-  "〈엘리멘테일〉 불·물·번개 공격 이펙트 제작": "Elementail · Created fire, water, and lightning attack effects.",
+  "〈엘리멘테일〉 불·물·번개 공격 이펙트 제작": "ELEMENTAIL · Created fire, water, and lightning attack effects.",
   "3D 아트": "3D art",
   "〈How We Die〉 보드판과 타일 모델링(Blender), 텍스처 제작(Photoshop)": "How We Die · Modeled the board and tiles in Blender and textured them in Photoshop.",
   "화재로 훼손된 수사 기록을 복원하고 문서 사이의 단서를 연결하는 추리 게임": "A detective game about restoring fire-damaged case files and connecting clues across documents",
@@ -93,7 +97,7 @@ const english = {
   "포스트 프로세싱 셰이더 개발": "post-processing shader for dithering and halftones",
   "공식 페이지": "Official site",
   "영상 보기": "Watch video",
-  "엘리멘테일": "Elementail",
+  "엘리멘테일": "ELEMENTAIL",
   "카드를 원하는 만큼 뽑아 공격하지만 덱이 바닥나면 패배하는 덱 빌딩 로그라이크": "A deckbuilding roguelike where you can draw as many cards as you like, but an empty deck means defeat",
   "프로젝트 기간": "Project period",
   "개발 리드 · PM · 전투 시스템": "Development lead · PM · Combat systems",
@@ -185,7 +189,7 @@ const english = {
   "BIC 전시 후": "After BIC,",
   "디스이즈게임 단독 기사": "This Is Game",
   "발행": "published an exclusive feature.",
-  "타코 튜스데이! - 시뮬레이션 타이쿤": "Taco Tuesday! – Simulation Tycoon",
+  "타코 튜스데이! - 시뮬레이션 타이쿤": "Taco Tuesday! : Idle Tycoon",
   "타코 스택을 옮기고 판매하는 하이브리드 캐주얼 게임": "A hybrid casual game about moving and selling stacks of tacos",
   "쿡앱스": "CookApps",
   "매장 오브젝트 디자인을 선택해 나만의 타코 매장 만들기!": "Pick your decor and build a taco shop of your own.",
@@ -200,7 +204,7 @@ const english = {
   "URP 파이프라인 기반의 3D 프로젝트": "A 3D project built with URP.",
   "일꾼 AI 시스템 구현": "Built worker AI.",
   "기타 아웃게임 / UI 구현": "Developed metagame features and UI.",
-  "에그 몬스터 : 슬라임 디펜스": "Egg Monster: Slime Defense",
+  "에그 몬스터 : 슬라임 디펜스": "Egg Monster : Slime Legend",
   "3매치/타워 디펜스 게임": "A match-3 tower defense game",
   "다양한 에그몬들을 키우고 조합해 몰려오는 적들을 격파하자!": "Raise and combine egg monsters to fend off waves of enemies.",
   "전체 인게임 구조 설계 및 개발": "designed and implemented the entire gameplay architecture",
@@ -410,7 +414,7 @@ const english = {
   "본 페이지에서는 RPG 플레이 영상만 수록합니다.": "Only the RPG gameplay video is shown here.",
   "프로젝트": "Professional work",
   "아티클": "Articles",
-  "기존 PR을 분석해 변경 위험도를 판단하는 하네스를 만들고, 엘리멘테일과 페이크북의 CS 분류부터 수정 PR 생성까지 자동화했다.": "I used past PRs to assess change risk and automated support triage and fix PRs for Elementail and Fakebook.",
+  "기존 PR을 분석해 변경 위험도를 판단하는 하네스를 만들고, 엘리멘테일과 페이크북의 CS 분류부터 수정 PR 생성까지 자동화했다.": "I used past PRs to assess change risk and automated support triage and fix PRs for ELEMENTAIL and FAKEBOOK.",
   "Jenkins 빌드 태그 사이의 변경 내역을 GPT로 분석해 QA 일감을 만들고, 검수 결과를 전사에 공유하는 웹을 만들었다.": "I built a web app that uses GPT to turn changes between Jenkins build tags into QA tasks and shares results across the company.",
   "Unite 2026: AssetBundle은 Content Directories로 진화했다!": "Unite 2026: From AssetBundles to Content Directories",
   "AssetBundle의 의존성 문제부터 Content Directories의 빌드 방식과 런타임 등록·로드·해제까지 정리했다.": "How Content Directories address AssetBundle dependencies, from building content to registering, loading, and unloading it at runtime.",
@@ -577,9 +581,11 @@ const languageButton = document.querySelector('#language');
 function localize(root) {
   const en = document.documentElement.lang === 'en';
   function update(node, format = translate) {
-    if (en && !originalText.has(node) && /[가-힣]/.test(node.nodeValue)) {
+    if (en && !originalText.has(node)) {
+      const translated = format(node.nodeValue);
+      if (translated === node.nodeValue) return;
       originalText.set(node, node.nodeValue);
-      node.nodeValue = format(node.nodeValue);
+      node.nodeValue = translated;
     } else if (!en && originalText.has(node)) {
       node.nodeValue = originalText.get(node);
       originalText.delete(node);
